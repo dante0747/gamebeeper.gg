@@ -28,7 +28,6 @@ Watch Signal launches with **8 verified video sources** across four categories:
 | Source | Channel | Topics |
 |--------|---------|--------|
 | The Game Awards | [@TheGameAwards](https://www.youtube.com/@TheGameAwards) | Trailers, Esports, Awards |
-| Summer Game Fest | [@SummerGameFest](https://www.youtube.com/@SummerGameFest) | Trailers, Showcases |
 
 ---
 

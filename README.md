@@ -113,7 +113,6 @@ It covers **PlayStation, Xbox, Nintendo, PC Gaming, Indie, Reviews, Trailers & R
 <details>
 <summary><strong>⭐ Reviews</strong></summary>
 
-- [IGN Reviews](https://www.ign.com/reviews)
 - [GameSpot Reviews](https://www.gamespot.com/reviews/)
 - [Push Square Reviews](https://www.pushsquare.com/reviews)
 - [Pure Xbox Reviews](https://www.purexbox.com/reviews)
@@ -125,14 +124,7 @@ It covers **PlayStation, Xbox, Nintendo, PC Gaming, Indie, Reviews, Trailers & R
 <details>
 <summary><strong>🎬 Trailers</strong></summary>
 
-- [Gematsu Trailers](https://www.gematsu.com/category/trailers)
-
-</details>
-
-<details>
-<summary><strong>🏆 Esports</strong></summary>
-
-- [Dot Esports](https://dotesports.com/)
+- [Gematsu Trailers](https://www.gematsu.com/tag/trailers)
 
 </details>
 
