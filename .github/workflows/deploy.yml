@@ -119,6 +119,16 @@ jobs:
         if: always()
         run: node scripts/generate-sitemap.mjs && node scripts/generate-seo-content.mjs
 
+      # ── Surface broken sources ──────────────────────────────────────────
+      # Failing feeds / video channels are recorded in the health files but
+      # never fail the build. Emit a warning annotation (with how many runs in
+      # a row it has been failing) for each one, plus a job-summary table.
+      # Runs before the commit step so HEAD still holds the previous run's
+      # health files for the streak lookup.
+      - name: Check source health
+        if: always()
+        run: node scripts/check-source-health.mjs
+
       # ── Commit updated AI cache back to repo ────────────────────────────
       - name: Commit updated data & AI cache
         if: always()
