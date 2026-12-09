@@ -1,8 +1,36 @@
 {
-  "generatedAt": "2026-12-09T04:14:11.985Z",
+  "generatedAt": "2026-12-09T05:12:00.886Z",
   "sourceCount": 7,
   "videoCount": 84,
   "videos": [
+    {
+      "id": "yt-lPWd5L0tmGs",
+      "contentType": "video",
+      "provider": "youtube",
+      "providerVideoId": "lPWd5L0tmGs",
+      "sourceId": "ign-yt",
+      "sourceName": "IGN",
+      "sourceType": "editorial",
+      "title": "Marathon - Official Expedition Overview Trailer",
+      "description": "Take a look at the Expedition Overview Trailer for Marathon, the hit sci-fi first-person action shooter developed by Bungie. Players can get an in-depth look at the multi-run Expedition mode that challenges Runners alone or in teams to complete objectives and grow in power across two runs with a fin",
+      "publishedAt": "2026-12-09T04:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lPWd5L0tmGs/hqdefault.jpg",
+      "thumbnailFallback": "https://i.ytimg.com/vi/lPWd5L0tmGs/mqdefault.jpg",
+      "duration": null,
+      "liveStatus": "none",
+      "topics": [
+        "Latest",
+        "Reviews",
+        "Trailers",
+        "PlayStation"
+      ],
+      "videoGenre": "trailer",
+      "official": false,
+      "externalUrl": "https://www.youtube.com/watch?v=lPWd5L0tmGs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/lPWd5L0tmGs",
+      "bookmarked": false,
+      "accentColor": "#e80000"
+    },
     {
       "id": "yt-IebosohgtDk",
       "contentType": "video",
@@ -379,34 +407,6 @@
       "official": false,
       "externalUrl": "https://www.youtube.com/watch?v=SgcjOLX7D9k",
       "embedUrl": "https://www.youtube-nocookie.com/embed/SgcjOLX7D9k",
-      "bookmarked": false,
-      "accentColor": "#e80000"
-    },
-    {
-      "id": "yt-iajAOyFfljM",
-      "contentType": "video",
-      "provider": "youtube",
-      "providerVideoId": "iajAOyFfljM",
-      "sourceId": "ign-yt",
-      "sourceName": "IGN",
-      "sourceType": "editorial",
-      "title": "Codex Eternal Eclipse - Official Kickstarter Gameplay Trailer | Latin-American Games Showcase 2026",
-      "description": "Here's a look at the Kickstarter Gameplay Trailer for Codex: Eternal Eclipse, an narrative-driven strategy RPG developed by Mogu. Players will embark on a grand journey that tells a story about tragedy viewed through charming eyes. Engage in turn-based combat where timing matters and karma shapes fa",
-      "publishedAt": "2026-12-09T02:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iajAOyFfljM/hqdefault.jpg",
-      "thumbnailFallback": "https://i.ytimg.com/vi/iajAOyFfljM/mqdefault.jpg",
-      "duration": null,
-      "liveStatus": "none",
-      "topics": [
-        "Latest",
-        "Reviews",
-        "Trailers",
-        "PC"
-      ],
-      "videoGenre": "trailer",
-      "official": false,
-      "externalUrl": "https://www.youtube.com/watch?v=iajAOyFfljM",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/iajAOyFfljM",
       "bookmarked": false,
       "accentColor": "#e80000"
     },
@@ -849,31 +849,6 @@
       "accentColor": "#52B043"
     },
     {
-      "id": "yt-Hq9GdYkYVT4",
-      "contentType": "video",
-      "provider": "youtube",
-      "providerVideoId": "Hq9GdYkYVT4",
-      "sourceId": "nintendo-yt",
-      "sourceName": "Nintendo",
-      "sourceType": "official-platform",
-      "title": "Tomodachi Life: Living the Dream – Season’s Greetings – Nintendo Switch",
-      "description": "The Tomodachi Life: Living the Dream game is available now on the Nintendo Switch system and playable on the Nintendo Switch 2 system. A free demo is also available: https://ninten.do/6002xTmnn\n \nAh, winter…time to adorn your home with seasonal trimmings, wrangle everyone for family photos, and enjo",
-      "publishedAt": "2026-12-08T17:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Hq9GdYkYVT4/hqdefault.jpg",
-      "thumbnailFallback": "https://i.ytimg.com/vi/Hq9GdYkYVT4/mqdefault.jpg",
-      "duration": null,
-      "liveStatus": "none",
-      "topics": [
-        "Nintendo"
-      ],
-      "videoGenre": "trailer",
-      "official": true,
-      "externalUrl": "https://www.youtube.com/watch?v=Hq9GdYkYVT4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Hq9GdYkYVT4",
-      "bookmarked": false,
-      "accentColor": "#E40012"
-    },
-    {
       "id": "yt-CFy1IkjqCis",
       "contentType": "video",
       "provider": "youtube",
@@ -900,6 +875,31 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/CFy1IkjqCis",
       "bookmarked": false,
       "accentColor": "#f26722"
+    },
+    {
+      "id": "yt-Hq9GdYkYVT4",
+      "contentType": "video",
+      "provider": "youtube",
+      "providerVideoId": "Hq9GdYkYVT4",
+      "sourceId": "nintendo-yt",
+      "sourceName": "Nintendo",
+      "sourceType": "official-platform",
+      "title": "Tomodachi Life: Living the Dream – Season’s Greetings – Nintendo Switch",
+      "description": "The Tomodachi Life: Living the Dream game is available now on the Nintendo Switch system and playable on the Nintendo Switch 2 system. A free demo is also available: https://ninten.do/6002xTmnn\n \nAh, winter…time to adorn your home with seasonal trimmings, wrangle everyone for family photos, and enjo",
+      "publishedAt": "2026-12-08T17:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Hq9GdYkYVT4/hqdefault.jpg",
+      "thumbnailFallback": "https://i.ytimg.com/vi/Hq9GdYkYVT4/mqdefault.jpg",
+      "duration": null,
+      "liveStatus": "none",
+      "topics": [
+        "Nintendo"
+      ],
+      "videoGenre": "trailer",
+      "official": true,
+      "externalUrl": "https://www.youtube.com/watch?v=Hq9GdYkYVT4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Hq9GdYkYVT4",
+      "bookmarked": false,
+      "accentColor": "#E40012"
     },
     {
       "id": "yt-CDDEr4C_lbQ",
