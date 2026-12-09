@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-09T13:13:19.307Z",
+  "generatedAt": "2026-12-09T14:12:25.075Z",
   "sourceCount": 7,
   "videoCount": 84,
   "videos": [
+    {
+      "id": "yt-19FuBnwpGMg",
+      "contentType": "video",
+      "provider": "youtube",
+      "providerVideoId": "19FuBnwpGMg",
+      "sourceId": "ign-yt",
+      "sourceName": "IGN",
+      "sourceType": "editorial",
+      "title": "Subnautica 2: First Impressions of the 2.0 Tar Trek Update",
+      "description": "After crafting a new depth module for the Tadpole that increased my safe dive depth to 800 meters, as opposed to the 450 meters of the previous version, I set to exploring the new Tar Delta region. This is always one of my favorite moments in a new Subnautica playthrough: imagining how much new stuf",
+      "publishedAt": "2026-12-09T14:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/19FuBnwpGMg/hqdefault.jpg",
+      "thumbnailFallback": "https://i.ytimg.com/vi/19FuBnwpGMg/mqdefault.jpg",
+      "duration": null,
+      "liveStatus": "none",
+      "topics": [
+        "Latest",
+        "Reviews",
+        "Trailers"
+      ],
+      "videoGenre": "trailer",
+      "official": false,
+      "externalUrl": "https://www.youtube.com/watch?v=19FuBnwpGMg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/19FuBnwpGMg",
+      "bookmarked": false,
+      "accentColor": "#e80000"
+    },
     {
       "id": "yt-mZeqZcKA-A8",
       "contentType": "video",
@@ -404,34 +431,6 @@
       "official": false,
       "externalUrl": "https://www.youtube.com/watch?v=CjWiVKoURLk",
       "embedUrl": "https://www.youtube-nocookie.com/embed/CjWiVKoURLk",
-      "bookmarked": false,
-      "accentColor": "#e80000"
-    },
-    {
-      "id": "yt-HHYs04DSgvM",
-      "contentType": "video",
-      "provider": "youtube",
-      "providerVideoId": "HHYs04DSgvM",
-      "sourceId": "ign-yt",
-      "sourceName": "IGN",
-      "sourceType": "editorial",
-      "title": "Reg Mortus - Official Reveal Trailer | Latin-American Games Showcase 2026",
-      "description": "Watch the Reveal Trailer for Reg Mortus, an isometric acton game developed by Revenant Interactive and Titan Games. Players will get a cinematic look at the narrative of Reg Mortus, with a look at intense and vibrant gameplay. Reg Mortus is coming soon to PC (Steam).\n\n#IGN #gaming",
-      "publishedAt": "2026-12-09T02:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HHYs04DSgvM/hqdefault.jpg",
-      "thumbnailFallback": "https://i.ytimg.com/vi/HHYs04DSgvM/mqdefault.jpg",
-      "duration": null,
-      "liveStatus": "none",
-      "topics": [
-        "Latest",
-        "Reviews",
-        "Trailers",
-        "PC"
-      ],
-      "videoGenre": "trailer",
-      "official": false,
-      "externalUrl": "https://www.youtube.com/watch?v=HHYs04DSgvM",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/HHYs04DSgvM",
       "bookmarked": false,
       "accentColor": "#e80000"
     },
@@ -874,6 +873,31 @@
       "accentColor": "#52B043"
     },
     {
+      "id": "yt-Hq9GdYkYVT4",
+      "contentType": "video",
+      "provider": "youtube",
+      "providerVideoId": "Hq9GdYkYVT4",
+      "sourceId": "nintendo-yt",
+      "sourceName": "Nintendo",
+      "sourceType": "official-platform",
+      "title": "Tomodachi Life: Living the Dream – Season’s Greetings – Nintendo Switch",
+      "description": "The Tomodachi Life: Living the Dream game is available now on the Nintendo Switch system and playable on the Nintendo Switch 2 system. A free demo is also available: https://ninten.do/6002xTmnn\n \nAh, winter…time to adorn your home with seasonal trimmings, wrangle everyone for family photos, and enjo",
+      "publishedAt": "2026-12-08T17:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Hq9GdYkYVT4/hqdefault.jpg",
+      "thumbnailFallback": "https://i.ytimg.com/vi/Hq9GdYkYVT4/mqdefault.jpg",
+      "duration": null,
+      "liveStatus": "none",
+      "topics": [
+        "Nintendo"
+      ],
+      "videoGenre": "trailer",
+      "official": true,
+      "externalUrl": "https://www.youtube.com/watch?v=Hq9GdYkYVT4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Hq9GdYkYVT4",
+      "bookmarked": false,
+      "accentColor": "#E40012"
+    },
+    {
       "id": "yt-CFy1IkjqCis",
       "contentType": "video",
       "provider": "youtube",
@@ -900,31 +924,6 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/CFy1IkjqCis",
       "bookmarked": false,
       "accentColor": "#f26722"
-    },
-    {
-      "id": "yt-Hq9GdYkYVT4",
-      "contentType": "video",
-      "provider": "youtube",
-      "providerVideoId": "Hq9GdYkYVT4",
-      "sourceId": "nintendo-yt",
-      "sourceName": "Nintendo",
-      "sourceType": "official-platform",
-      "title": "Tomodachi Life: Living the Dream – Season’s Greetings – Nintendo Switch",
-      "description": "The Tomodachi Life: Living the Dream game is available now on the Nintendo Switch system and playable on the Nintendo Switch 2 system. A free demo is also available: https://ninten.do/6002xTmnn\n \nAh, winter…time to adorn your home with seasonal trimmings, wrangle everyone for family photos, and enjo",
-      "publishedAt": "2026-12-08T17:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Hq9GdYkYVT4/hqdefault.jpg",
-      "thumbnailFallback": "https://i.ytimg.com/vi/Hq9GdYkYVT4/mqdefault.jpg",
-      "duration": null,
-      "liveStatus": "none",
-      "topics": [
-        "Nintendo"
-      ],
-      "videoGenre": "trailer",
-      "official": true,
-      "externalUrl": "https://www.youtube.com/watch?v=Hq9GdYkYVT4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/Hq9GdYkYVT4",
-      "bookmarked": false,
-      "accentColor": "#E40012"
     },
     {
       "id": "yt-CDDEr4C_lbQ",
