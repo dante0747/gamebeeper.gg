@@ -1,25 +1,71 @@
 {
-  "generatedAt": "2026-12-20T10:09:14.862Z",
+  "generatedAt": "2026-12-20T11:08:08.229Z",
   "feedCount": 34,
   "articleCount": 396,
-  "successFeeds": 34,
-  "failedFeeds": 0,
+  "successFeeds": 33,
+  "failedFeeds": 1,
   "articles": [
     {
-      "id": "2fc4a04b1a7b",
-      "title": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
-      "link": "https://www.polygon.com/avengers-doomsday-fantastic-four-malice-explained/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-20T10:00:16.000Z",
-      "summary": "In Avengers: Doomsday , Doctor Victor von Doom (Robert Downey Jr.) comes from the same universe as the Fantastic Four and attended MIT with Reed Richards (Pedro Pascal). Reed turns to his old friend for help when a multi…",
+      "id": "a68c6aa3c41c",
+      "title": "42% of tested websites with 'reject all' cookies option still loaded tracking services anyway",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks",
+      "source": "Tom's Hardware",
+      "sourceId": "toms-hardware",
+      "category": "Hardware",
+      "publishedAt": "2026-12-20T11:00:00.000Z",
+      "summary": "A website security and privacy testing service said that 42% of websites it tested gave users the option to reject all tracking cookies but loaded them anyway. According to OpenDingo , it checked 40,215 websites between …",
       "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif",
+      "image": "https://cdn.mos.cms.futurecdn.net/SS9HUuGkoiusDFKnhifSLn-1920-80.png",
+      "fallbackImage": "/assets/fallbacks/hardware.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.757Z",
+      "sponsored": true
+    },
+    {
+      "id": "231733536b1a",
+      "title": "Trench Engr. on Steam and Google Play",
+      "link": "https://turkraftgames.itch.io/trench-engr/devlog/1884433/trench-engr-on-steam-and-google-play",
+      "source": "itch.io Devlogs",
+      "sourceId": "itch-io-blog",
+      "category": "Indie",
+      "publishedAt": "2026-12-20T10:46:13.000Z",
+      "summary": "Trench Engr. now has its page on Steam . You can wishlist it there, and it helps us a lot. The Somme, 1 July 1916. The free demo is on Steam too. It has Basic Training, the three Training lessons and...",
+      "summaryType": "snippet",
+      "image": "https://img.itch.zone/aW1nLzM0MzE5ODc5LnBuZw==/350x196%23c/KOFOeW.png",
+      "fallbackImage": "/assets/fallbacks/indie.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
+      "sponsored": true
+    },
+    {
+      "id": "01b4b92d94c6",
+      "title": "Scarlett Johansson says Robert Pattinson Batman II team-up was long overdue",
+      "link": "https://www.gamesradar.com/entertainment/dc-movies/scarlett-johansson-says-robert-pattinson-batman-ii-team-up-was-long-overdue/",
+      "source": "GamesRadar",
+      "sourceId": "gamesradar",
+      "category": "Industry",
+      "publishedAt": "2026-12-20T10:33:54.000Z",
+      "summary": "She might be keeping quiet about the role she's playing in The Batman Part II , but Scarlett Johansson is very open about one thing: she's excited to finally work with what appears to be Hollywood's busiest star, Robert …",
+      "summaryType": "snippet",
+      "image": "https://cdn.mos.cms.futurecdn.net/ASVnqgqsJgTHjJDhP85tU5-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.753Z",
-      "sponsored": true
+      "fetchedAt": "2026-12-20T11:07:47.735Z"
+    },
+    {
+      "id": "2d8878154a4a",
+      "title": "0.5.4: the wildlife gets cheaper to draw",
+      "link": "https://lost-rabbit-digital.itch.io/xerophobia/devlog/1884558/054-the-wildlife-gets-cheaper-to-draw",
+      "source": "itch.io Devlogs",
+      "sourceId": "itch-io-blog",
+      "category": "Indie",
+      "publishedAt": "2026-12-20T10:28:13.000Z",
+      "summary": "Xerophobia 0.5.4 is out on both channels, Windows and Quest. Far animals were costing a dozen draws each 0.5.2 added a trick for standalone Quest: once an animal is far enough away, its separate parts...",
+      "summaryType": "snippet",
+      "image": "https://img.itch.zone/aW1nLzM0MjY4MjYwLnBuZw==/original/AtSwKn.png",
+      "fallbackImage": "/assets/fallbacks/indie.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.764Z"
     },
     {
       "id": "7fd3217a888c",
@@ -34,7 +80,7 @@
       "image": "https://images.nintendolife.com/2e5bd6cc89c78/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.777Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -50,7 +96,7 @@
       "image": "https://assetsio.gnwcdn.com/the-sunday-papers-big.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.362Z",
+      "fetchedAt": "2026-12-20T11:07:47.353Z",
       "sponsored": true
     },
     {
@@ -66,7 +112,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/7JzrBPBjFTf7uopdNW8PKU-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.488Z",
+      "fetchedAt": "2026-12-20T11:07:47.735Z",
       "sponsored": true
     },
     {
@@ -82,7 +128,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/dpPP2MtKg6vqA55NaAo544-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.488Z",
+      "fetchedAt": "2026-12-20T11:07:47.735Z",
       "sponsored": true
     },
     {
@@ -98,39 +144,23 @@
       "image": "https://images.nintendolife.com/dd7f353aa28b6/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.777Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
-      "id": "c8d2dd79bbaf",
-      "title": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
-      "link": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-20T09:04:17.000Z",
-      "summary": "Brandon Sanderson is best known for his complex magic systems and worldbuilding, but the prolific author has always had a penchant for fairy-tale romance. His first book , Elantris , ends with the happy reunion of Prince…",
+      "id": "1f32f4580c76",
+      "title": "Nintendo Switch 2 and Switch file sizes &#8211; Big Hops Together, Demon Turf for Switch 2, Sombras: Negative Frames, more",
+      "link": "https://nintendoeverything.com/nintendo-switch-2-and-switch-file-sizes-big-hops-together-demon-turf-sombras-negative-frames-more/",
+      "source": "Nintendo Everything",
+      "sourceId": "nintendo-everything",
+      "category": "Nintendo",
+      "publishedAt": "2026-12-20T08:37:32.000Z",
+      "summary": "Listings on the eShops provide file sizes for a bunch of Nintendo Switch 2 and Switch games. These include Big Hops Together, Demon Turf for Nintendo Switch 2, Sombras: Negative Frames, and more. Here&#8217;s the full ro…",
       "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fires-of-december.jpg",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Demon-Turf-Sw-2.jpg",
+      "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.753Z",
-      "sponsored": true
-    },
-    {
-      "id": "1eeecc9f3604",
-      "title": "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel",
-      "link": "https://www.polygon.com/the-beekeeper-jason-statham-perfect-action-movie-free-on-tubi/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-20T09:04:17.000Z",
-      "summary": "Jason Statham is arguably one of the hardest-working actors in the action genre. For over 20 years, he's managed to build a steady career starring in long-running action franchises, including the Transporter trilogy and …",
-      "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/the-beekeeper-2.jpg",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.753Z",
+      "fetchedAt": "2026-12-20T11:07:47.216Z",
       "sponsored": true
     },
     {
@@ -146,7 +176,7 @@
       "image": "https://www.destructoid.com/wp-content/uploads/2026/12/ss_56a83dc93d4e201cada30bcedc1aeecdd4d642b0.1920x1080-e1797274706772.jpg?quality=89&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.258Z",
+      "fetchedAt": "2026-12-20T11:07:46.847Z",
       "sponsored": true
     },
     {
@@ -162,23 +192,23 @@
       "image": "https://images.nintendolife.com/3be3cf9267279/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.777Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
-      "id": "c6c52769c18f",
-      "title": "Version r4",
-      "link": "https://idraluna-archives.itch.io/the-land-of-zurth-an-antarctic-hexcrawl/devlog/1884108/version-r4",
-      "source": "itch.io Devlogs",
-      "sourceId": "itch-io-blog",
-      "category": "Indie",
-      "publishedAt": "2026-12-20T07:12:26.000Z",
-      "summary": "In June I said that I probably wouldn’t release any updates to Zurth until I had finished compiling the Antarctic Adventure Anthology . But the Anthology has proven to be a bigger task than anticipa...",
+      "id": "ecd80dccf483",
+      "title": "OG&#8217;s Counter-Strike company declared bankrupt months after €704,379 loss",
+      "link": "https://esportsinsider.com/2026/12/ogs-counter-strike-company-declared-bankrupt-months-after-e704379-loss",
+      "source": "Esports Insider",
+      "sourceId": "esports-insider",
+      "category": "Esports",
+      "publishedAt": "2026-12-20T07:18:19.000Z",
+      "summary": "OG CS ApS, the company behind OG&#039;s Counter-Strike team, has been declared bankrupt with players and staff owed money. Its accounts showed cash nearly gone months earlier, and the case lands in the same month as Fnat…",
       "summaryType": "snippet",
       "image": null,
-      "fallbackImage": "/assets/fallbacks/indie.svg",
+      "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "fetchedAt": "2026-12-20T11:07:47.428Z",
       "sponsored": true
     },
     {
@@ -194,7 +224,7 @@
       "image": "https://images.nintendolife.com/4732d7102754c/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.777Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -210,7 +240,7 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Ocarina-3.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.325Z",
+      "fetchedAt": "2026-12-20T11:07:47.216Z",
       "sponsored": true
     },
     {
@@ -226,7 +256,7 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Team17-Nintendo-Sw-2-Sw-sale-Blasphemous.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.325Z",
+      "fetchedAt": "2026-12-20T11:07:47.216Z",
       "sponsored": true
     },
     {
@@ -242,54 +272,7 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Kirby-and-the-World-Beyond-story-theories-1.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.325Z"
-    },
-    {
-      "id": "fcaca55f2fda",
-      "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
-      "link": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-20T03:15:16.000Z",
-      "summary": "Fantasy television has given us some of the most imaginative stories ever told, transporting viewers to magical kingdoms, mysterious alternate realities, and worlds filled with creatures that shouldn't exist. Shows like …",
-      "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jonathan-strange-mr-norrell-2015.jpg",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.753Z",
-      "sponsored": true
-    },
-    {
-      "id": "e4adb5ed3112",
-      "title": "10 Greatest Biographies That Read Like Page-Turning Novels",
-      "link": "https://www.polygon.com/best-biographies-page-turners/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-20T03:01:17.000Z",
-      "summary": "What makes someone worthy of a biography ? Is a remarkable achievement enough? What about a fascinating life during which nothing of particular note was achieved? Though the later can certainly be entertaining, the best …",
-      "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22320568/So3SBiRPxuzCD6w50YFeO3hYmLqbs5.png",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.753Z"
-    },
-    {
-      "id": "bead9eed8559",
-      "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
-      "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-20T02:15:16.000Z",
-      "summary": "Pokémon games come in all shapes and forms. There are the mainline Pokémon games, where players must collect 'em all and engage in battle with other trainers. But these pocket monsters have appeared in other video game g…",
-      "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.753Z",
-      "sponsored": true
+      "fetchedAt": "2026-12-20T11:07:47.216Z"
     },
     {
       "id": "aab851399cc8",
@@ -304,7 +287,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.416Z",
+      "fetchedAt": "2026-12-20T11:07:46.715Z",
       "sponsored": true
     },
     {
@@ -320,7 +303,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.325Z"
+      "fetchedAt": "2026-12-20T11:07:47.216Z"
     },
     {
       "id": "345d8160823a",
@@ -335,7 +318,7 @@
       "image": "https://images.pushsquare.com/e7cb289ce9ab3/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.360Z",
       "sponsored": true
     },
     {
@@ -351,7 +334,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.343Z",
+      "fetchedAt": "2026-12-20T11:07:47.254Z",
       "sponsored": true
     },
     {
@@ -367,7 +350,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/vampireparty.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.568Z",
+      "fetchedAt": "2026-12-20T11:07:47.726Z",
       "sponsored": true
     },
     {
@@ -383,23 +366,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/01/21/yakuza2thumb-1769024330166.png",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.417Z",
-      "sponsored": true
-    },
-    {
-      "id": "1ad2b6f3dfcd",
-      "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
-      "link": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-19T23:10:16.000Z",
-      "summary": "With an increasing number of video game publishers moving away from physical releases, fans were worried that this would be the case with Phantom Blade Zero . Well, there's good news and bad news. The good news is that P…",
-      "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.753Z",
+      "fetchedAt": "2026-12-20T11:07:46.715Z",
       "sponsored": true
     },
     {
@@ -412,10 +379,10 @@
       "publishedAt": "2026-12-19T23:09:27.000Z",
       "summary": "Hi guys!! Now you can make animations within the plugin!! It&#039;s still somewhat barebones, but I hope you&#039;ll like it! >;3 Changelog: Added visible pivot points (the little faces) they disappear when usi...",
       "summaryType": "snippet",
-      "image": "https://img.itch.zone/aW1nLzM0MTM0NTA5LmdpZg==/original/RZrugF.gif",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/indie.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -431,23 +398,7 @@
       "image": "https://img.itch.zone/aW1nLzM0MjkyMzg1LnBuZw==/350x196%23c/1OTHou.png",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
-      "sponsored": true
-    },
-    {
-      "id": "6e9ab2017c4e",
-      "title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
-      "link": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-19T23:00:17.000Z",
-      "summary": "Avengers: Doomsday begins at full speed, throwing us onto a crumbling planet. Within minutes, the cameos start pouring in, as an iconic mix of characters we’ve known for decades suddenly start fighting. This is what epic…",
-      "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mystique-edited.jpg",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.753Z",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -463,7 +414,7 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Final-Fantasy-7-Remake-series-risky-financial-success.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.325Z",
+      "fetchedAt": "2026-12-20T11:07:47.216Z",
       "sponsored": true
     },
     {
@@ -479,7 +430,7 @@
       "image": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.353Z",
       "sponsored": true
     },
     {
@@ -495,7 +446,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.344Z",
+      "fetchedAt": "2026-12-20T11:07:47.255Z",
       "sponsored": true
     },
     {
@@ -511,7 +462,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.344Z",
+      "fetchedAt": "2026-12-20T11:07:47.255Z",
       "sponsored": true
     },
     {
@@ -527,7 +478,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.344Z",
+      "fetchedAt": "2026-12-20T11:07:47.255Z",
       "sponsored": true
     },
     {
@@ -543,7 +494,7 @@
       "image": "https://kotaku.com/app/uploads/2025/07/60668ce2e684d7e9510807472974b7ad-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.568Z",
+      "fetchedAt": "2026-12-20T11:07:47.726Z",
       "sponsored": true
     },
     {
@@ -556,10 +507,10 @@
       "publishedAt": "2026-12-19T22:23:25.000Z",
       "summary": "Heyo~ Happy Holidays, brought to you from Santa Artisan. It’s been very busy the past few months. To start things off, we have a new key art, drawn by Vy Tran! Writing: Last update, we talked about...",
       "summaryType": "snippet",
-      "image": null,
+      "image": "https://img.itch.zone/aW1nLzMxNzAxMTM5LnBuZw==/original/cL4kRO.png",
       "fallbackImage": "/assets/fallbacks/indie.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -575,7 +526,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -591,7 +542,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/1999-Set-A-Stargazing-by-Keiko-Fukuyama.webp?w=636",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.288Z",
+      "fetchedAt": "2026-12-20T11:07:46.736Z",
       "sponsored": true
     },
     {
@@ -607,7 +558,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.258Z",
+      "fetchedAt": "2026-12-20T11:07:46.847Z",
       "sponsored": true
     },
     {
@@ -623,7 +574,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.417Z",
+      "fetchedAt": "2026-12-20T11:07:46.715Z",
       "sponsored": true
     },
     {
@@ -639,7 +590,7 @@
       "image": "https://assetsio.gnwcdn.com/coinflict.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.353Z",
       "sponsored": true
     },
     {
@@ -655,7 +606,7 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Tales-of-the-Abyss-Reprise-why-only-Luke-is-playable.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.326Z",
+      "fetchedAt": "2026-12-20T11:07:47.216Z",
       "sponsored": true
     },
     {
@@ -671,23 +622,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.258Z",
-      "sponsored": true
-    },
-    {
-      "id": "79948db2b25e",
-      "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
-      "link": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-19T21:00:17.000Z",
-      "summary": "As record-breaking as The Game Awards were in 2026, leaks and years of watching the show made the event fairly predictable overall. Before you shoot: Grand Theft Auto 6 absolutely deserved all those wins. Did it make it …",
-      "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.754Z",
+      "fetchedAt": "2026-12-20T11:07:46.847Z",
       "sponsored": true
     },
     {
@@ -703,7 +638,7 @@
       "image": "https://images.pushsquare.com/ae2236ed5a280/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.360Z",
       "sponsored": true
     },
     {
@@ -719,7 +654,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/19/lost-order-story-screen-2-1797710610678.png",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.417Z",
+      "fetchedAt": "2026-12-20T11:07:46.716Z",
       "sponsored": true
     },
     {
@@ -735,7 +670,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/TPLrQiiE9uTnHswYRCrDQZ-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.488Z",
+      "fetchedAt": "2026-12-20T11:07:47.736Z",
       "sponsored": true
     },
     {
@@ -751,7 +686,7 @@
       "image": "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.568Z"
+      "fetchedAt": "2026-12-20T11:07:47.726Z"
     },
     {
       "id": "2919ab7d5737",
@@ -766,7 +701,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.258Z",
+      "fetchedAt": "2026-12-20T11:07:46.847Z",
       "sponsored": true
     },
     {
@@ -782,7 +717,7 @@
       "image": "https://www.destructoid.com/wp-content/uploads/2026/12/holiday-break-gift-of-the-lotus-alerts-v0-xj40pqfc778i1.webp?quality=89&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.258Z",
+      "fetchedAt": "2026-12-20T11:07:46.847Z",
       "sponsored": true
     },
     {
@@ -798,7 +733,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.344Z",
+      "fetchedAt": "2026-12-20T11:07:47.255Z",
       "sponsored": true
     },
     {
@@ -814,7 +749,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/en-1-sample-page-notfinal-19887496398697698.png?resize=1024%2C724",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.455Z",
+      "fetchedAt": "2026-12-20T11:07:47.615Z",
       "sponsored": true
     },
     {
@@ -830,23 +765,7 @@
       "image": "https://images.pushsquare.com/a7c0c9111738a/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
-      "sponsored": true
-    },
-    {
-      "id": "e15af66e1e55",
-      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
-      "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
-      "source": "Polygon",
-      "sourceId": "polygon",
-      "category": "Industry",
-      "publishedAt": "2026-12-19T19:41:29.000Z",
-      "summary": "The roguelike-action bullet-heaven indie Megabonk was released in summer 2025, and it quickly went viral, amassing thousands of players and positive reviews. Although it's a 3D game, it's quite similar to Vampire Survivo…",
-      "summaryType": "snippet",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.754Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -862,7 +781,7 @@
       "image": "https://www.destructoid.com/wp-content/uploads/2026/12/warcraft-3.jpg?quality=89&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.259Z",
+      "fetchedAt": "2026-12-20T11:07:46.848Z",
       "sponsored": true
     },
     {
@@ -878,7 +797,7 @@
       "image": "https://kotaku.com/app/uploads/2025/11/gremlins_1984_photo_1920x1080-8-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.568Z",
+      "fetchedAt": "2026-12-20T11:07:47.726Z",
       "sponsored": true
     },
     {
@@ -894,7 +813,7 @@
       "image": "https://assets-prd.ignimgs.com/2025/10/06/megabonk-quickreview-blogroll-1759785792647.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.417Z"
+      "fetchedAt": "2026-12-20T11:07:46.716Z"
     },
     {
       "id": "a3c6e94f78a8",
@@ -909,7 +828,7 @@
       "image": "https://www.destructoid.com/wp-content/uploads/2026/12/Warframe-Tau-Promo-Art-Brysko-Entrati-Larynde-1920.jpg?quality=89&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.259Z",
+      "fetchedAt": "2026-12-20T11:07:46.848Z",
       "sponsored": true
     },
     {
@@ -925,7 +844,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/Naruto-Project-Rasengan-official-artwork-Shueisha-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.568Z",
+      "fetchedAt": "2026-12-20T11:07:47.726Z",
       "sponsored": true
     },
     {
@@ -941,7 +860,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.259Z",
+      "fetchedAt": "2026-12-20T11:07:46.848Z",
       "sponsored": true
     },
     {
@@ -957,7 +876,7 @@
       "image": "https://assetsio.gnwcdn.com/moonblade.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -973,7 +892,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.344Z",
+      "fetchedAt": "2026-12-20T11:07:47.255Z",
       "sponsored": true
     },
     {
@@ -989,7 +908,7 @@
       "image": "https://img.itch.zone/aW1nLzEyNTc0OTM0LnBuZw==/original/YVuCi0.png",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.492Z"
+      "fetchedAt": "2026-12-20T11:07:47.764Z"
     },
     {
       "id": "c28e87e61b97",
@@ -1004,7 +923,7 @@
       "image": "https://images.pushsquare.com/e8508b331f174/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -1020,7 +939,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.259Z",
+      "fetchedAt": "2026-12-20T11:07:46.848Z",
       "sponsored": true
     },
     {
@@ -1036,7 +955,7 @@
       "image": "https://www.destructoid.com/wp-content/uploads/2026/12/bioshock-memento-mori.jpg?quality=89&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.259Z",
+      "fetchedAt": "2026-12-20T11:07:46.848Z",
       "sponsored": true
     },
     {
@@ -1052,7 +971,7 @@
       "image": "https://images.pushsquare.com/cc2201c5d51bd/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -1068,7 +987,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-residentevil-veronica-blogroll-1797341097978.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.418Z",
+      "fetchedAt": "2026-12-20T11:07:46.717Z",
       "sponsored": true
     },
     {
@@ -1084,39 +1003,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/WzgEcXtR8YKNWj9Rvxf5tk-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
-      "sponsored": true
-    },
-    {
-      "id": "f353499503cd",
-      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-      "source": "PC Gamer",
-      "sourceId": "pc-gamer",
-      "category": "PC",
-      "publishedAt": "2026-12-19T18:00:00.000Z",
-      "summary": "I've said it before, and I'll say it again: the Metal Gear Solid Master Collection Vol 1 is in a great state now. Fire up any of the included games and go, and you're gonna have a good time. But that doesn't mean there i…",
-      "summaryType": "snippet",
-      "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
-      "fallbackImage": "/assets/fallbacks/pc.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.344Z",
-      "sponsored": true
-    },
-    {
-      "id": "251a5b3ef2cd",
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-      "source": "PC Gamer",
-      "sourceId": "pc-gamer",
-      "category": "PC",
-      "publishedAt": "2026-12-19T18:00:00.000Z",
-      "summary": "Personal Pick In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of t…",
-      "summaryType": "snippet",
-      "image": "https://cdn.mos.cms.futurecdn.net/kdcChmMhVdQNVkFx5A6Rk7-1920-80.jpg",
-      "fallbackImage": "/assets/fallbacks/pc.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.344Z",
+      "fetchedAt": "2026-12-20T11:07:47.736Z",
       "sponsored": true
     },
     {
@@ -1132,7 +1019,39 @@
       "image": "https://cdn.mos.cms.futurecdn.net/cLDGhcbcyPNKSiShp9zEsA-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.346Z",
+      "fetchedAt": "2026-12-20T11:07:47.256Z",
+      "sponsored": true
+    },
+    {
+      "id": "f353499503cd",
+      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+      "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+      "source": "PC Gamer",
+      "sourceId": "pc-gamer",
+      "category": "PC",
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "summary": "I've said it before, and I'll say it again: the Metal Gear Solid Master Collection Vol 1 is in a great state now. Fire up any of the included games and go, and you're gonna have a good time. But that doesn't mean there i…",
+      "summaryType": "snippet",
+      "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
+      "fallbackImage": "/assets/fallbacks/pc.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.256Z",
+      "sponsored": true
+    },
+    {
+      "id": "251a5b3ef2cd",
+      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+      "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "source": "PC Gamer",
+      "sourceId": "pc-gamer",
+      "category": "PC",
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "summary": "Personal Pick In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of t…",
+      "summaryType": "snippet",
+      "image": "https://cdn.mos.cms.futurecdn.net/kdcChmMhVdQNVkFx5A6Rk7-1920-80.jpg",
+      "fallbackImage": "/assets/fallbacks/pc.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.256Z",
       "sponsored": true
     },
     {
@@ -1148,7 +1067,7 @@
       "image": "https://assetsio.gnwcdn.com/raft-the-deep.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -1164,7 +1083,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/19/naruto-manga-creator-1797702554228.png",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.418Z",
+      "fetchedAt": "2026-12-20T11:07:46.717Z",
       "sponsored": true
     },
     {
@@ -1180,7 +1099,7 @@
       "image": "https://www.destructoid.com/wp-content/uploads/2025/07/image-2025-07-08T105300.088.jpg?quality=89&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.260Z",
+      "fetchedAt": "2026-12-20T11:07:46.849Z",
       "sponsored": true
     },
     {
@@ -1196,7 +1115,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/CnJWdbuUXW9R6KxFBXdNef-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
+      "fetchedAt": "2026-12-20T11:07:47.736Z",
       "sponsored": true
     },
     {
@@ -1212,7 +1131,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/CUXsZt3zZgszJMhs78Y52G-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.346Z",
+      "fetchedAt": "2026-12-20T11:07:47.257Z",
       "sponsored": true
     },
     {
@@ -1228,7 +1147,7 @@
       "image": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -1244,7 +1163,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/37f2Z9DSiSR3EzY86gRVT9-1920-80.png",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.474Z",
+      "fetchedAt": "2026-12-20T11:07:47.757Z",
       "sponsored": true
     },
     {
@@ -1260,7 +1179,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.190Z",
+      "fetchedAt": "2026-12-20T11:07:46.772Z",
       "sponsored": true
     },
     {
@@ -1276,7 +1195,7 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Jujutsu-Kaisen-Rumble-Survivaton-Panda-and-Aoi-Todo.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.326Z",
+      "fetchedAt": "2026-12-20T11:07:47.216Z",
       "sponsored": true
     },
     {
@@ -1292,7 +1211,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2024/04/monopoly-go-dice-links-free-11.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -1308,7 +1227,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/gFRiUEY6TqpGUqf35kYEM3-1920-80.png",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.474Z",
+      "fetchedAt": "2026-12-20T11:07:47.758Z",
       "sponsored": true
     },
     {
@@ -1324,7 +1243,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/KNoR7tY2aBY46ABM2PbVKf-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
+      "fetchedAt": "2026-12-20T11:07:47.736Z",
       "sponsored": true
     },
     {
@@ -1340,7 +1259,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/cArLcg2WStG7chTBQbhpYU-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.475Z",
+      "fetchedAt": "2026-12-20T11:07:47.759Z",
       "sponsored": true
     },
     {
@@ -1356,7 +1275,7 @@
       "image": "https://images.purexbox.com/aeead6627a66e/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.485Z",
       "sponsored": true
     },
     {
@@ -1372,7 +1291,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/BHS_Bluey_New-Farm-Park-1-scaled-1.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.290Z",
+      "fetchedAt": "2026-12-20T11:07:46.738Z",
       "sponsored": true
     },
     {
@@ -1388,7 +1307,7 @@
       "image": "https://images.nintendolife.com/2ba719da55124/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.777Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -1404,7 +1323,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/Ba8wNaXf5DLk33bQ49xAT5-1920-80.png",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.346Z"
+      "fetchedAt": "2026-12-20T11:07:47.257Z"
     },
     {
       "id": "0da116806461",
@@ -1416,10 +1335,10 @@
       "publishedAt": "2026-12-19T15:56:40.000Z",
       "summary": "Hello everyone, I did some updates on the current demo for IROR. For starters... no, I did not add day 2. Anything that involves the upcoming days will be given when the game is completed, progress wi...",
       "summaryType": "snippet",
-      "image": null,
+      "image": "https://img.itch.zone/aW1nLzI4NzEyMTA5LnBuZw==/original/EkBBao.png",
       "fallbackImage": "/assets/fallbacks/indie.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -1435,7 +1354,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.476Z"
+      "fetchedAt": "2026-12-20T11:07:47.759Z"
     },
     {
       "id": "ecf01f0cde2f",
@@ -1447,10 +1366,10 @@
       "publishedAt": "2026-12-19T15:49:49.000Z",
       "summary": "Version 3.0.1 is now available and addresses a couple of important fixes! Last month’s version 3, admittedly, forced a major change in how heroes are positioned on the screen. Now, you can choose, a...",
       "summaryType": "snippet",
-      "image": "https://img.itch.zone/aW1nLzIyMzIwOTI3LnBuZw==/original/NX%2Bf5Q.png",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/indie.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -1466,7 +1385,7 @@
       "image": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.191Z",
+      "fetchedAt": "2026-12-20T11:07:46.772Z",
       "sponsored": true
     },
     {
@@ -1482,7 +1401,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/XSmGCAUBerwsBhZgUEkxS-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.476Z",
+      "fetchedAt": "2026-12-20T11:07:47.759Z",
       "sponsored": true
     },
     {
@@ -1498,7 +1417,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/10/21/codwf4dmz-blogroll-1792622752717.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.418Z",
+      "fetchedAt": "2026-12-20T11:07:46.717Z",
       "sponsored": true
     },
     {
@@ -1514,7 +1433,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/match-232949-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -1530,23 +1449,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-4ee0fb0453908893c1f21ef7b9a80b3d3b634e83-1920x1080-1797544456329.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.418Z",
-      "sponsored": true
-    },
-    {
-      "id": "b0810568a222",
-      "title": "What Happens After \"The First Strange Thing\"?",
-      "link": "https://jarkaz.itch.io/the-summer-of-secret-places/devlog/1881407/what-happens-after-the-first-strange-thing",
-      "source": "itch.io Devlogs",
-      "sourceId": "itch-io-blog",
-      "category": "Indie",
-      "publishedAt": "2026-12-19T14:59:34.000Z",
-      "summary": "Hey everyone, The gate to the old recreation lake is chained shut. The changing rooms have been empty for years. You’ve passed this place a hundred times on your bike. Today, something is different...",
-      "summaryType": "snippet",
-      "image": null,
-      "fallbackImage": "/assets/fallbacks/indie.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "fetchedAt": "2026-12-20T11:07:46.718Z",
       "sponsored": true
     },
     {
@@ -1562,7 +1465,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/pvzufZSS2FjVzMwqvVR3x8-1920-80.png",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.476Z",
+      "fetchedAt": "2026-12-20T11:07:47.759Z",
       "sponsored": true
     },
     {
@@ -1578,7 +1481,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/DrVcQXCyRaqt62Bu5FhJK8-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.476Z",
+      "fetchedAt": "2026-12-20T11:07:47.759Z",
       "sponsored": true
     },
     {
@@ -1594,7 +1497,7 @@
       "image": "https://images.purexbox.com/ded09ddb68a42/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.485Z",
       "sponsored": true
     },
     {
@@ -1610,7 +1513,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/18/ud2-1797635389916.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.418Z",
+      "fetchedAt": "2026-12-20T11:07:46.718Z",
       "sponsored": true
     },
     {
@@ -1626,7 +1529,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/WEJmSPHXWTjQXfHbu7wMh6-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.476Z",
+      "fetchedAt": "2026-12-20T11:07:47.760Z",
       "sponsored": true
     },
     {
@@ -1642,7 +1545,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/emaxcferSy4JC6ZzwVUVbe-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.477Z",
+      "fetchedAt": "2026-12-20T11:07:47.760Z",
       "sponsored": true
     },
     {
@@ -1658,7 +1561,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/18/doomsday-blogroll-06-1797637150583.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.419Z",
+      "fetchedAt": "2026-12-20T11:07:46.719Z",
       "sponsored": true
     },
     {
@@ -1674,7 +1577,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.419Z",
+      "fetchedAt": "2026-12-20T11:07:46.719Z",
       "sponsored": true
     },
     {
@@ -1690,7 +1593,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/2026-Best-Board-Games.jpg?w=300",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.291Z",
+      "fetchedAt": "2026-12-20T11:07:46.739Z",
       "sponsored": true
     },
     {
@@ -1706,7 +1609,7 @@
       "image": "https://images.nintendolife.com/a98d30a2e4b91/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.777Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -1722,7 +1625,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/ss-bc3a945facfa72208f309a730c67e4b9e126efa01920x1080.jpg?resize=1024%2C576",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.455Z",
+      "fetchedAt": "2026-12-20T11:07:47.615Z",
       "sponsored": true
     },
     {
@@ -1738,7 +1641,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/mWKmDJbSyUJu2hq6nZ9Fw5-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
+      "fetchedAt": "2026-12-20T11:07:47.736Z",
       "sponsored": true
     },
     {
@@ -1754,7 +1657,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.347Z",
+      "fetchedAt": "2026-12-20T11:07:47.258Z",
       "sponsored": true
     },
     {
@@ -1770,7 +1673,7 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Pokemon-Champions-future-plans.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.326Z",
+      "fetchedAt": "2026-12-20T11:07:47.216Z",
       "sponsored": true
     },
     {
@@ -1786,7 +1689,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/dZLiKMHjyBQ7gQjyXW8haE-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.477Z",
+      "fetchedAt": "2026-12-20T11:07:47.760Z",
       "sponsored": true
     },
     {
@@ -1802,7 +1705,7 @@
       "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.191Z",
+      "fetchedAt": "2026-12-20T11:07:46.772Z",
       "sponsored": true
     },
     {
@@ -1818,7 +1721,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.568Z"
+      "fetchedAt": "2026-12-20T11:07:47.727Z"
     },
     {
       "id": "204337561a90",
@@ -1833,7 +1736,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/GBWUJEEqSPkCAGvUb4ekqK-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
+      "fetchedAt": "2026-12-20T11:07:47.736Z",
       "sponsored": true
     },
     {
@@ -1849,7 +1752,7 @@
       "image": "https://images.purexbox.com/78cb66ac90ce9/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -1865,7 +1768,7 @@
       "image": "https://nintendoeverything.com/wp-content/uploads/Attack-on-Titan-3.png",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.326Z",
+      "fetchedAt": "2026-12-20T11:07:47.217Z",
       "sponsored": true
     },
     {
@@ -1881,7 +1784,7 @@
       "image": "https://images.digitalfoundry.net/9f022842d3e20/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.287Z",
+      "fetchedAt": "2026-12-20T11:07:48.281Z",
       "sponsored": true
     },
     {
@@ -1897,7 +1800,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/gouCtmSHKJJLP8CP9BpbQ3-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.477Z",
+      "fetchedAt": "2026-12-20T11:07:47.761Z",
       "sponsored": true
     },
     {
@@ -1913,7 +1816,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/WVMd7mn5YGPzvTTh9MpPa7-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.477Z",
+      "fetchedAt": "2026-12-20T11:07:47.761Z",
       "sponsored": true
     },
     {
@@ -1929,7 +1832,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ofFV4iJ9zTizP6J9rvFJUD-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
+      "fetchedAt": "2026-12-20T11:07:47.736Z",
       "sponsored": true
     },
     {
@@ -1945,7 +1848,7 @@
       "image": "https://assetsio.gnwcdn.com/XBOX_SKYDANCE_BW_1920x1080_12_18_2026.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.432Z",
+      "fetchedAt": "2026-12-20T11:07:47.840Z",
       "sponsored": true
     },
     {
@@ -1961,7 +1864,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/NCKtQyLs79qmMgEAzANqp3-1920-80.png",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.477Z"
+      "fetchedAt": "2026-12-20T11:07:47.761Z"
     },
     {
       "id": "b3186f578a06",
@@ -1976,7 +1879,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.347Z"
+      "fetchedAt": "2026-12-20T11:07:47.258Z"
     },
     {
       "id": "9cc9a4bad473",
@@ -1991,7 +1894,7 @@
       "image": "https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.192Z",
+      "fetchedAt": "2026-12-20T11:07:46.772Z",
       "sponsored": true
     },
     {
@@ -2007,7 +1910,7 @@
       "image": "https://images.pushsquare.com/5d222483999a9/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -2023,7 +1926,7 @@
       "image": "https://images.purexbox.com/6ee2cb8ceea2f/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -2039,7 +1942,7 @@
       "image": "https://images.nintendolife.com/9246d6fc44604/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.777Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -2055,7 +1958,7 @@
       "image": "https://assetsio.gnwcdn.com/Marathon-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -2071,7 +1974,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/e7iTAiyvXRQXVZxbXASskX-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.478Z",
+      "fetchedAt": "2026-12-20T11:07:47.761Z",
       "sponsored": true
     },
     {
@@ -2087,7 +1990,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ydskacT4qftevATP2VmY9e-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
+      "fetchedAt": "2026-12-20T11:07:47.736Z",
       "sponsored": true
     },
     {
@@ -2103,23 +2006,8 @@
       "image": "https://assetsio.gnwcdn.com/LIKE-A-DRAGON_-INFINITE-WEALTH-_-LAUNCH-101-TRAILER-2-40-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.192Z",
+      "fetchedAt": "2026-12-20T11:07:46.772Z",
       "sponsored": true
-    },
-    {
-      "id": "501229afa668",
-      "title": "Scientists build edible 'noodle battery' powered by gastric fluids",
-      "link": "https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily",
-      "source": "Tom's Hardware",
-      "sourceId": "toms-hardware",
-      "category": "Hardware",
-      "publishedAt": "2026-12-19T11:30:00.000Z",
-      "summary": "Materials scientists from Fudan University in Shanghai developed a new way to power implanted devices by making patients ingest a “noodle battery.” According to Ars Technica , the “B-noodle” is a thin, flexible strand ma…",
-      "summaryType": "snippet",
-      "image": "https://cdn.mos.cms.futurecdn.net/qHQ4XosywhvBHeKTsXESMS-1920-80.png",
-      "fallbackImage": "/assets/fallbacks/hardware.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.478Z"
     },
     {
       "id": "33bcda35b4e1",
@@ -2134,7 +2022,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Halo_e9c827.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.291Z",
+      "fetchedAt": "2026-12-20T11:07:46.739Z",
       "sponsored": true
     },
     {
@@ -2150,7 +2038,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.347Z",
+      "fetchedAt": "2026-12-20T11:07:47.258Z",
       "sponsored": true
     },
     {
@@ -2166,7 +2054,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/hNT93x7K9znTG6zC6K6Ah6-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
+      "fetchedAt": "2026-12-20T11:07:47.737Z",
       "sponsored": true
     },
     {
@@ -2182,7 +2070,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/XAHkig2NSufHKxS4fH2NDP-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
+      "fetchedAt": "2026-12-20T11:07:47.737Z",
       "sponsored": true
     },
     {
@@ -2198,7 +2086,7 @@
       "image": "https://assetsio.gnwcdn.com/exodus-the-kay.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.192Z",
+      "fetchedAt": "2026-12-20T11:07:46.772Z",
       "sponsored": true
     },
     {
@@ -2214,7 +2102,7 @@
       "image": "https://images.nintendolife.com/a4efd1a1c95a6/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.778Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -2230,23 +2118,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/GDdq5ZicohvsCKk3aZKrDg-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.489Z",
-      "sponsored": true
-    },
-    {
-      "id": "18724ac8c50d",
-      "title": "Commandos: Origins &#8211; Deluxe Edition launch trailer &#8211; tactical stealth game releases on Nintendo Switch 2",
-      "link": "https://nintendoeverything.com/commandos-origins-deluxe-edition-launch-trailer/",
-      "source": "Nintendo Everything",
-      "sourceId": "nintendo-everything",
-      "category": "Nintendo",
-      "publishedAt": "2026-12-19T08:40:25.000Z",
-      "summary": "Commandos: Origins &#8211; Deluxe Edition has come to Nintendo Switch 2, and along with that, we have the launch trailer. The tactical stealth experience has now been ported over to the console, complete with mouse contr…",
-      "summaryType": "snippet",
-      "image": "https://nintendoeverything.com/wp-content/uploads/Commandos-Origins-Deluxe-Edition-launch-trailer.jpg",
-      "fallbackImage": "/assets/fallbacks/nintendo.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.326Z",
+      "fetchedAt": "2026-12-20T11:07:47.737Z",
       "sponsored": true
     },
     {
@@ -2262,7 +2134,7 @@
       "image": "https://assetsio.gnwcdn.com/weekend-snow-forest.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -2275,10 +2147,10 @@
       "publishedAt": "2026-12-19T07:11:58.000Z",
       "summary": "YFP Gaming won every series at the VCT Americas Last Chance Qualifier in São Paulo, with Matias &#039;saadhak&#039; Delipetro standing in as in-game leader. The win gives the North American side the last non-partner plac…",
       "summaryType": "snippet",
-      "image": null,
+      "image": "https://esportsinsider.com/wp-content/uploads/2026/12/match-368616.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.401Z",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.428Z",
       "sponsored": true
     },
     {
@@ -2294,7 +2166,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Jujutsu-Kaisen-PV_12-19-26.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.303Z",
+      "fetchedAt": "2026-12-20T11:07:46.694Z",
       "sponsored": true
     },
     {
@@ -2310,7 +2182,7 @@
       "image": "https://images.nintendolife.com/f55eeb59b72ca/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.778Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -2326,7 +2198,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.260Z",
+      "fetchedAt": "2026-12-20T11:07:46.849Z",
       "sponsored": true
     },
     {
@@ -2342,7 +2214,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/Halo-news-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.568Z",
+      "fetchedAt": "2026-12-20T11:07:47.727Z",
       "sponsored": true
     },
     {
@@ -2358,7 +2230,7 @@
       "image": "https://www.destructoid.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-27-at-12.32.57-AM-1.jpeg?quality=89&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.261Z",
+      "fetchedAt": "2026-12-20T11:07:46.850Z",
       "sponsored": true
     },
     {
@@ -2374,7 +2246,7 @@
       "image": "https://images.nintendolife.com/1f45c53d85278/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.778Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -2390,7 +2262,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/19/xbox-skydance-1797646849733.png",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.419Z",
+      "fetchedAt": "2026-12-20T11:07:46.720Z",
       "sponsored": true
     },
     {
@@ -2406,7 +2278,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/18/mayamobile-1797629090217.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.419Z",
+      "fetchedAt": "2026-12-20T11:07:46.720Z",
       "sponsored": true
     },
     {
@@ -2422,7 +2294,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Skydance_12-18-26.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.303Z"
+      "fetchedAt": "2026-12-20T11:07:46.694Z"
     },
     {
       "id": "51d6e36fcc8f",
@@ -2437,7 +2309,7 @@
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2027/12/XBOX_SKYDANCE_BW_1920x1080_12_18_2026-ed84a57ed3b4cb590a6c.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.314Z",
+      "fetchedAt": "2026-12-20T11:07:47.116Z",
       "sponsored": true
     },
     {
@@ -2453,7 +2325,7 @@
       "image": "https://img.itch.zone/aW1nLzM0MjIxNDYxLnBuZw==/350x196%23c/icrmgk.png",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -2469,7 +2341,7 @@
       "image": "https://assets-prd.ignimgs.com/2026/12/12/layton-br-1797036824394.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.419Z",
+      "fetchedAt": "2026-12-20T11:07:46.720Z",
       "sponsored": true
     },
     {
@@ -2485,7 +2357,7 @@
       "image": "https://images.nintendolife.com/553aa57813f09/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.778Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -2501,7 +2373,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/xeH5WwREN8xQuvEgGJcxV9-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.490Z",
+      "fetchedAt": "2026-12-20T11:07:47.737Z",
       "sponsored": true
     },
     {
@@ -2517,7 +2389,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.227Z"
+      "fetchedAt": "2026-12-20T11:07:46.941Z"
     },
     {
       "id": "7fba7e950c88",
@@ -2532,7 +2404,7 @@
       "image": "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.347Z",
+      "fetchedAt": "2026-12-20T11:07:47.258Z",
       "sponsored": true
     },
     {
@@ -2548,7 +2420,7 @@
       "image": "https://images.pushsquare.com/9c38c41e19972/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -2564,23 +2436,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Naruto-Ninja-Duel-Release_12-18-26.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.303Z",
-      "sponsored": true
-    },
-    {
-      "id": "3f786f2e016c",
-      "title": "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
-      "link": "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
-      "source": "GamesRadar",
-      "sourceId": "gamesradar",
-      "category": "Industry",
-      "publishedAt": "2026-12-18T23:22:24.000Z",
-      "summary": "Steam's constant flood of new releases has grown exponentially with the increasing power and proliferation of AI tools, and it's gotten to a point where Valve's review process can no longer handle all the new games pilin…",
-      "summaryType": "snippet",
-      "image": "https://cdn.mos.cms.futurecdn.net/Akh2QCcXR3ysWNXUPDdn2g-1920-80.jpg",
-      "fallbackImage": "/assets/fallbacks/industry.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.490Z",
+      "fetchedAt": "2026-12-20T11:07:46.694Z",
       "sponsored": true
     },
     {
@@ -2596,7 +2452,7 @@
       "image": "https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.568Z"
+      "fetchedAt": "2026-12-20T11:07:47.727Z"
     },
     {
       "id": "482042b7a2f5",
@@ -2611,7 +2467,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.456Z",
+      "fetchedAt": "2026-12-20T11:07:47.615Z",
       "sponsored": true
     },
     {
@@ -2627,7 +2483,7 @@
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Screenshot-1-Dumpster-Gang-19ce3e14adc3133eef8f.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.314Z",
+      "fetchedAt": "2026-12-20T11:07:47.116Z",
       "sponsored": true
     },
     {
@@ -2643,7 +2499,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/daw4kotakureview-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.568Z",
+      "fetchedAt": "2026-12-20T11:07:47.727Z",
       "sponsored": true
     },
     {
@@ -2656,10 +2512,10 @@
       "publishedAt": "2026-12-18T21:40:41.000Z",
       "summary": "Hey everyone. I&#039;ve been AWOL for a couple months now, not long after the release of the 0.5.3 update. In fact, I haven&#039;t touched anything Choicer Voicer-related. I was rebuilding the game from the gro...",
       "summaryType": "snippet",
-      "image": "https://img.itch.zone/aW1nLzE2NzMxNTMxLnBuZw==/original/VAt8zJ.png",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/indie.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -2675,7 +2531,7 @@
       "image": "https://www.destructoid.com/wp-content/uploads/2026/12/Greatfather-Winter-in-Ironforge-in-World-of-Warcraft-Forever.-Image-via-Blizzard-Entertainment-1.png?resize=1024%2C640&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.261Z",
+      "fetchedAt": "2026-12-20T11:07:46.850Z",
       "sponsored": true
     },
     {
@@ -2691,7 +2547,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/doomsday-2-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.569Z",
+      "fetchedAt": "2026-12-20T11:07:47.727Z",
       "sponsored": true
     },
     {
@@ -2707,7 +2563,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/ss-ec9bc14da12260c1c1d17312efbf55a6c2154c031920x1080-1.jpg?resize=1200%2C675",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.456Z",
+      "fetchedAt": "2026-12-20T11:07:47.615Z",
       "sponsored": true
     },
     {
@@ -2723,7 +2579,7 @@
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/OVScreenshot1-491b49d8e2d21cb82765.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.315Z",
+      "fetchedAt": "2026-12-20T11:07:47.117Z",
       "sponsored": true
     },
     {
@@ -2739,7 +2595,7 @@
       "image": null,
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.262Z",
+      "fetchedAt": "2026-12-20T11:07:46.851Z",
       "sponsored": true
     },
     {
@@ -2755,7 +2611,7 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.227Z",
+      "fetchedAt": "2026-12-20T11:07:46.941Z",
       "sponsored": true
     },
     {
@@ -2771,7 +2627,7 @@
       "image": "https://assetsio.gnwcdn.com/JUDAS---Geoff-Plays-Ken-Levine's-New-Game-in-Boston-0-6-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.192Z",
+      "fetchedAt": "2026-12-20T11:07:46.773Z",
       "sponsored": true
     },
     {
@@ -2787,7 +2643,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.569Z",
+      "fetchedAt": "2026-12-20T11:07:47.727Z",
       "sponsored": true
     },
     {
@@ -2803,7 +2659,7 @@
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Street_PC_1_17_0_1920x1080_screen_01-50587a6d1c5cc02206b2.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.315Z",
+      "fetchedAt": "2026-12-20T11:07:47.117Z",
       "sponsored": true
     },
     {
@@ -2816,10 +2672,10 @@
       "publishedAt": "2026-12-18T20:00:00.000Z",
       "summary": "It’s been a few months since Ace Combat 8: Wings of Theve took off in October 2026 , but Bandai Namco only just launched a demo. People on the PS5, Xbox Series X, and PC can now try the flight sim before buying it. This …",
       "summaryType": "snippet",
-      "image": "https://www.siliconera.com/wp-content/uploads/2026/12/ss-9a10471075c3e34d3dcfa7def65d23a2adca478d1920x1080.jpg",
+      "image": null,
       "fallbackImage": "/assets/fallbacks/indie.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.456Z",
+      "imageType": "fallback",
+      "fetchedAt": "2026-12-20T11:07:47.615Z",
       "sponsored": true
     },
     {
@@ -2835,7 +2691,7 @@
       "image": "https://blog.playstation.com/tachyon/2024/11/ffbf3dfa1a09770e562560053f40c215838e3643.jpeg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.066Z",
+      "fetchedAt": "2026-12-20T11:07:47.289Z",
       "sponsored": true
     },
     {
@@ -2851,7 +2707,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/xmen-1-1280x721.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.569Z"
+      "fetchedAt": "2026-12-20T11:07:47.727Z"
     },
     {
       "id": "28538e1cb56b",
@@ -2866,7 +2722,7 @@
       "image": "https://kotaku.com/app/uploads/2024/08/08e8070f2ec503f6cfb5d117ba69b95e-1280x720.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.569Z",
+      "fetchedAt": "2026-12-20T11:07:47.727Z",
       "sponsored": true
     },
     {
@@ -2882,7 +2738,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/doomsday1.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.569Z",
+      "fetchedAt": "2026-12-20T11:07:47.727Z",
       "sponsored": true
     },
     {
@@ -2898,7 +2754,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.292Z",
+      "fetchedAt": "2026-12-20T11:07:46.740Z",
       "sponsored": true
     },
     {
@@ -2914,7 +2770,7 @@
       "image": "https://images.purexbox.com/b3389eadb3d05/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -2930,7 +2786,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/hzjf-llbkaa-6ts.jpeg?resize=900%2C900",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.456Z",
+      "fetchedAt": "2026-12-20T11:07:47.615Z",
       "sponsored": true
     },
     {
@@ -2946,7 +2802,7 @@
       "image": "https://images.pushsquare.com/1b2c01ecf45fb/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -2962,7 +2818,7 @@
       "image": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.192Z"
+      "fetchedAt": "2026-12-20T11:07:46.773Z"
     },
     {
       "id": "eb289055a3b7",
@@ -2977,7 +2833,7 @@
       "image": "https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.569Z"
+      "fetchedAt": "2026-12-20T11:07:47.727Z"
     },
     {
       "id": "5c7335956e1b",
@@ -2992,7 +2848,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Vampire-Party_2026_12-18-26_012.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.303Z"
+      "fetchedAt": "2026-12-20T11:07:46.694Z"
     },
     {
       "id": "172dc3d790b2",
@@ -3007,7 +2863,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_bdf9d4f628789ed7327fd3da445e1eb6221662c9.1920x1080.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.292Z",
+      "fetchedAt": "2026-12-20T11:07:46.740Z",
       "sponsored": true
     },
     {
@@ -3023,7 +2879,7 @@
       "image": "https://live.staticflickr.com/65535/55714086446_955b20a980_k.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.066Z"
+      "fetchedAt": "2026-12-20T11:07:47.290Z"
     },
     {
       "id": "a7a756d3c474",
@@ -3038,7 +2894,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/screenshot-1242x2208-01-1.png?resize=1200%2C2133",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.456Z",
+      "fetchedAt": "2026-12-20T11:07:47.616Z",
       "sponsored": true
     },
     {
@@ -3054,7 +2910,7 @@
       "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.193Z",
+      "fetchedAt": "2026-12-20T11:07:46.773Z",
       "sponsored": true
     },
     {
@@ -3070,7 +2926,7 @@
       "image": "https://assetsio.gnwcdn.com/myst-atrus.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z"
+      "fetchedAt": "2026-12-20T11:07:47.354Z"
     },
     {
       "id": "e38a815c5bdd",
@@ -3085,7 +2941,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.238Z",
+      "fetchedAt": "2026-12-20T11:07:46.918Z",
       "sponsored": true
     },
     {
@@ -3101,7 +2957,7 @@
       "image": "https://images.nintendolife.com/d4aeec5501c14/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.778Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -3114,10 +2970,10 @@
       "publishedAt": "2026-12-18T17:35:39.000Z",
       "summary": "This version of the generator is now properly released. I was planning to make one more preview, but I fell ill and decided against making major changes while having a fever. Those \"deeper\" changes wi...",
       "summaryType": "snippet",
-      "image": null,
+      "image": "https://img.itch.zone/aW1nLzE1MzkzNzExLnBuZw==/original/W3JY59.png",
       "fallbackImage": "/assets/fallbacks/indie.svg",
-      "imageType": "fallback",
-      "fetchedAt": "2026-12-20T10:09:05.492Z"
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.764Z"
     },
     {
       "id": "440dd03b9448",
@@ -3132,7 +2988,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/1a28a1b6198100-screenshoturl.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.292Z",
+      "fetchedAt": "2026-12-20T11:07:46.740Z",
       "sponsored": true
     },
     {
@@ -3148,7 +3004,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=300",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.292Z"
+      "fetchedAt": "2026-12-20T11:07:46.741Z"
     },
     {
       "id": "385cf275f7c0",
@@ -3163,7 +3019,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/original/1165/11653967/3373904-binding-of-isaac-switch-eshop-sale.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.293Z",
+      "fetchedAt": "2026-12-20T11:07:46.741Z",
       "sponsored": true
     },
     {
@@ -3179,7 +3035,7 @@
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Famly-Render-fcfbc5735e8835fe0bd5.png",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.315Z",
+      "fetchedAt": "2026-12-20T11:07:47.117Z",
       "sponsored": true
     },
     {
@@ -3195,7 +3051,7 @@
       "image": "https://images.nintendolife.com/ca53cb0d6b530/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.778Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
     },
     {
@@ -3211,7 +3067,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/1999tokoyo-building-julietta-12162026.png?resize=1200%2C675",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.456Z",
+      "fetchedAt": "2026-12-20T11:07:47.616Z",
       "sponsored": true
     },
     {
@@ -3227,7 +3083,7 @@
       "image": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.193Z",
+      "fetchedAt": "2026-12-20T11:07:46.773Z",
       "sponsored": true
     },
     {
@@ -3243,7 +3099,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg?w=300",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.293Z",
+      "fetchedAt": "2026-12-20T11:07:46.742Z",
       "sponsored": true
     },
     {
@@ -3259,7 +3115,7 @@
       "image": "https://assetsio.gnwcdn.com/falling-frontier-2.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -3275,7 +3131,7 @@
       "image": "https://images.purexbox.com/9c654c1e4b272/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z"
+      "fetchedAt": "2026-12-20T11:07:47.486Z"
     },
     {
       "id": "a55f969019e2",
@@ -3290,7 +3146,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/007-1.png?w=300",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.294Z"
+      "fetchedAt": "2026-12-20T11:07:46.742Z"
     },
     {
       "id": "3bfc4cda8f08",
@@ -3305,7 +3161,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/adopt-me-codes-header-pcgn.jpeg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -3321,7 +3177,7 @@
       "image": "https://images.pushsquare.com/79be6c8119004/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -3337,7 +3193,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/image_152617.png?w=636",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.294Z",
+      "fetchedAt": "2026-12-20T11:07:46.742Z",
       "sponsored": true
     },
     {
@@ -3353,7 +3209,7 @@
       "image": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.193Z",
+      "fetchedAt": "2026-12-20T11:07:46.773Z",
       "sponsored": true
     },
     {
@@ -3369,7 +3225,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Moonblade-Ann_12-18-26.jpg",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.303Z",
+      "fetchedAt": "2026-12-20T11:07:46.694Z",
       "sponsored": true
     },
     {
@@ -3385,7 +3241,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/interview_iointeractive_bondvillian_tierlist_v3.jpg?w=300",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.294Z",
+      "fetchedAt": "2026-12-20T11:07:46.743Z",
       "sponsored": true
     },
     {
@@ -3401,7 +3257,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/hzyi4gnbyaarvbe-b4a440.jpeg?resize=1080%2C1440",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.456Z",
+      "fetchedAt": "2026-12-20T11:07:47.616Z",
       "sponsored": true
     },
     {
@@ -3417,7 +3273,7 @@
       "image": "https://assetsio.gnwcdn.com/TolZ-header.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/industry.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.193Z",
+      "fetchedAt": "2026-12-20T11:07:46.773Z",
       "sponsored": true
     },
     {
@@ -3433,7 +3289,7 @@
       "image": "https://images.purexbox.com/080b1e81778a1/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -3449,7 +3305,7 @@
       "image": "https://images.pushsquare.com/53ca244103ad9/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -3465,7 +3321,23 @@
       "image": "https://assetsio.gnwcdn.com/007-first-light-sequels-amazon-boss-says-more-01.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
+      "sponsored": true
+    },
+    {
+      "id": "64d72d993200",
+      "title": "007 First Light is getting a sequel",
+      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "source": "The Verge",
+      "sourceId": "the-verge-gaming",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T15:22:32.000Z",
+      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light…",
+      "summaryType": "snippet",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:46.941Z",
       "sponsored": true
     },
     {
@@ -3481,8 +3353,38 @@
       "image": "https://images.nintendolife.com/916d26fb06108/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.778Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
+    },
+    {
+      "id": "a6af540f157b",
+      "title": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
+      "link": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+      "source": "GamesIndustry.biz",
+      "sourceId": "gamesindustry",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T15:12:30.000Z",
+      "summary": "Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS).",
+      "summaryType": "snippet",
+      "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-6_0-14-scaled.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:47.840Z"
+    },
+    {
+      "id": "0500c963521a",
+      "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+      "link": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+      "source": "Eurogamer",
+      "sourceId": "eurogamer",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T15:03:10.000Z",
+      "summary": "007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios.",
+      "summaryType": "snippet",
+      "image": "https://assetsio.gnwcdn.com/007-secuela.webp?width=690&quality=85&format=jpg&auto=webp",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:46.773Z"
     },
     {
       "id": "dc5cc7dfea16",
@@ -3497,7 +3399,7 @@
       "image": "https://blog.playstation.com/tachyon/2026/12/1a40c16b0dab3b1ffdc4200b0a67c478da39a9cc.png",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.066Z",
+      "fetchedAt": "2026-12-20T11:07:47.290Z",
       "sponsored": true
     },
     {
@@ -3513,7 +3415,7 @@
       "image": "https://images.pushsquare.com/3a6df50e46f7d/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -3529,7 +3431,7 @@
       "image": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.316Z",
+      "fetchedAt": "2026-12-20T11:07:47.118Z",
       "sponsored": true
     },
     {
@@ -3545,7 +3447,38 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/hz07jjqayaazlsn.jpeg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.456Z",
+      "fetchedAt": "2026-12-20T11:07:47.616Z",
+      "sponsored": true
+    },
+    {
+      "id": "ed8c06ffc2e9",
+      "title": "GTA 6: Gallivanter Baller ST-D vehicle location",
+      "link": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
+      "source": "VGC",
+      "sourceId": "vgc",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T14:55:53.000Z",
+      "summary": "The best place to find the Gallivanter Baller ST-D in Grand Theft Auto 6… Source",
+      "summaryType": "snippet",
+      "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Gallivanter-Baller-ST-D-vehicle-location-1.jpg",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:46.685Z"
+    },
+    {
+      "id": "1ad46f1099ea",
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "source": "The Verge",
+      "sourceId": "the-verge-gaming",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T14:54:59.000Z",
+      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie…",
+      "summaryType": "snippet",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:46.941Z",
       "sponsored": true
     },
     {
@@ -3561,7 +3494,7 @@
       "image": "https://img.itch.zone/aW1nLzM0MTg2ODYxLnBuZw==/350x196%23c/jikxX3.png",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -3577,8 +3510,23 @@
       "image": "https://images.nintendolife.com/b5a86dc9598a8/large.jpg",
       "fallbackImage": "/assets/fallbacks/nintendo.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.778Z",
+      "fetchedAt": "2026-12-20T11:07:47.377Z",
       "sponsored": true
+    },
+    {
+      "id": "cc0b03c9661e",
+      "title": "Romancing SaGa 3: Destinies United details more traveling companions, the Four Sinistrals, Abyss Gates, and War Mode",
+      "link": "https://www.gematsu.com/2026/12/romancing-saga-3-destinies-united-details-more-traveling-companions-the-four-sinistrals-abyss-gates-and-war-mode",
+      "source": "Gematsu",
+      "sourceId": "gematsu",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T14:43:48.000Z",
+      "summary": "Square Enix has released new information and screenshots for Romancing SaGa 3: Destinies United introducing … Source",
+      "summaryType": "snippet",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Romancing-SaGa-3-Destinies-United_2026_12-18-26_016.jpg",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:46.694Z"
     },
     {
       "id": "875cc89c7861",
@@ -3593,7 +3541,54 @@
       "image": "https://images.purexbox.com/42d7934a2f39b/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
+      "sponsored": true
+    },
+    {
+      "id": "1f3f351b79f4",
+      "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+      "link": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
+      "source": "VGC",
+      "sourceId": "vgc",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T14:29:45.000Z",
+      "summary": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6… Source",
+      "summaryType": "snippet",
+      "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-1010-Mural-locations-secret-mission-walkthrough-4-1.jpg",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:46.685Z",
+      "sponsored": true
+    },
+    {
+      "id": "5abb5f154ce0",
+      "title": "007 First Light is officially getting a sequel",
+      "link": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
+      "source": "VGC",
+      "sourceId": "vgc",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T14:20:15.000Z",
+      "summary": "IO Interactive and Amazon MGM confirm 007 First Light 2 is in development… Source",
+      "summaryType": "snippet",
+      "image": "https://www.videogameschronicle.com/files/2026/12/unnamed-12.png",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:46.685Z"
+    },
+    {
+      "id": "e3ea85cec06b",
+      "title": "007 First Light sequel in development",
+      "link": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
+      "source": "Gematsu",
+      "sourceId": "gematsu",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T14:15:26.000Z",
+      "summary": "A sequel to 007 First Light is underway at IO Interactive, the developer announced in … Source",
+      "summaryType": "snippet",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/007-First-Light-Sequel_12-18-26.jpg",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:46.694Z",
       "sponsored": true
     },
     {
@@ -3609,7 +3604,23 @@
       "image": "https://images.pushsquare.com/6882d0aad201e/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
+      "sponsored": true
+    },
+    {
+      "id": "9a370cb5cff7",
+      "title": "A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week",
+      "link": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
+      "source": "VGC",
+      "sourceId": "vgc",
+      "category": "Industry",
+      "publishedAt": "2026-12-18T14:10:14.000Z",
+      "summary": "The Legend of Zelda Direct will show footage from the film for the first time… Source",
+      "summaryType": "snippet",
+      "image": "https://www.videogameschronicle.com/files/2026/12/HZ037BVbgAAGqQU.jpg",
+      "fallbackImage": "/assets/fallbacks/industry.svg",
+      "imageType": "real",
+      "fetchedAt": "2026-12-20T11:07:46.685Z",
       "sponsored": true
     },
     {
@@ -3625,7 +3636,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/match-232921-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -3641,7 +3652,7 @@
       "image": "https://blog.playstation.com/tachyon/2086/12/eeb5692eb0e1260fa1f83ba0fb727b6bc14b4678.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.067Z",
+      "fetchedAt": "2026-12-20T11:07:47.291Z",
       "sponsored": true
     },
     {
@@ -3657,7 +3668,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/final-fantasy-black-butler-collaboration-merchandise-list.jpg?w=724&",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.456Z"
+      "fetchedAt": "2026-12-20T11:07:47.616Z"
     },
     {
       "id": "600588e57139",
@@ -3672,7 +3683,7 @@
       "image": "https://assetsio.gnwcdn.com/ss_a5dc2606f11a318044cff8b9d48270f9ed034f7a.1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -3688,7 +3699,7 @@
       "image": "https://images.pushsquare.com/9a56e636e033f/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -3704,7 +3715,7 @@
       "image": "https://images.purexbox.com/1d1f2bc2221ab/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -3720,7 +3731,7 @@
       "image": "https://assetsio.gnwcdn.com/ss_0b0dbcb1c7f1cf7dfeb98716e3ef92d42ac3b95b.1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -3736,7 +3747,7 @@
       "image": "https://blog.playstation.com/tachyon/2026/12/f6ff0d87efac0c1b9fc54b684f0fe915525a00e7.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.069Z",
+      "fetchedAt": "2026-12-20T11:07:47.293Z",
       "sponsored": true
     },
     {
@@ -3752,7 +3763,7 @@
       "image": "https://images.digitalfoundry.net/6d009fb27b50f/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.281Z",
       "sponsored": true
     },
     {
@@ -3768,7 +3779,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/12/14135859/Girl-Design-screenshot-2-1024x640.png",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.440Z",
+      "fetchedAt": "2026-12-20T11:07:48.619Z",
       "sponsored": true
     },
     {
@@ -3784,7 +3795,7 @@
       "image": "https://images.purexbox.com/1d8beedae0e9f/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -3800,7 +3811,7 @@
       "image": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -3816,7 +3827,7 @@
       "image": "https://assetsio.gnwcdn.com/Star-Wars-Galactic-Racer-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.363Z",
+      "fetchedAt": "2026-12-20T11:07:47.354Z",
       "sponsored": true
     },
     {
@@ -3832,7 +3843,7 @@
       "image": "https://images.purexbox.com/775a334356141/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -3848,7 +3859,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/league-of-legends-2026-year-in-review-aram-mayhem-most-popular-mode-versus-summoners-rift-ranked.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -3864,7 +3875,7 @@
       "image": "https://images.pushsquare.com/40e29b83f4a55/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -3880,7 +3891,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/5-1r0701-eng1.png?resize=1024%2C576",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.457Z",
+      "fetchedAt": "2026-12-20T11:07:47.616Z",
       "sponsored": true
     },
     {
@@ -3896,7 +3907,7 @@
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f44a.png",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.402Z",
+      "fetchedAt": "2026-12-20T11:07:47.428Z",
       "sponsored": true
     },
     {
@@ -3912,7 +3923,7 @@
       "image": "https://img.itch.zone/aW1nLzM0MTU2NDgwLnBuZw==/350x196%23c/ZFClqf.png",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -3928,7 +3939,7 @@
       "image": "https://images.pushsquare.com/c2cdfd0f7336b/large.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.496Z",
+      "fetchedAt": "2026-12-20T11:07:47.361Z",
       "sponsored": true
     },
     {
@@ -3944,7 +3955,7 @@
       "image": "https://img.itch.zone/aW1nLzM0MTQ2MzUxLmdpZg==/original/6Bo3dS.gif",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.492Z",
+      "fetchedAt": "2026-12-20T11:07:47.764Z",
       "sponsored": true
     },
     {
@@ -3960,7 +3971,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AC8-Demo_12-17-26.jpg",
       "fallbackImage": "/assets/fallbacks/trailers.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.499Z"
+      "fetchedAt": "2026-12-20T11:07:47.489Z"
     },
     {
       "id": "506605bd8166",
@@ -3975,7 +3986,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/hzb2jgnbmaaaqpt.jpeg?resize=674%2C1199",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.457Z",
+      "fetchedAt": "2026-12-20T11:07:47.616Z",
       "sponsored": true
     },
     {
@@ -3991,7 +4002,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/hztzm-ibwaazlzw.jpeg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.457Z",
+      "fetchedAt": "2026-12-20T11:07:47.616Z",
       "sponsored": true
     },
     {
@@ -4007,7 +4018,7 @@
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/EJTackett11-PBAProBowling2027-bf4a7058ef67eb04d894-scaled.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.316Z",
+      "fetchedAt": "2026-12-20T11:07:47.118Z",
       "sponsored": true
     },
     {
@@ -4023,7 +4034,7 @@
       "image": "https://www.siliconera.com/wp-content/uploads/2026/12/ss03.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.457Z"
+      "fetchedAt": "2026-12-20T11:07:47.616Z"
     },
     {
       "id": "d4980a928f5d",
@@ -4038,7 +4049,7 @@
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/In-line-asset1-1ec34d785fcaf25dcb2b.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.317Z",
+      "fetchedAt": "2026-12-20T11:07:47.118Z",
       "sponsored": true
     },
     {
@@ -4054,7 +4065,7 @@
       "image": "https://images.purexbox.com/f24d68dd844cb/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -4070,7 +4081,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Everholme-Console_12-17-26.jpg",
       "fallbackImage": "/assets/fallbacks/trailers.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.499Z",
+      "fetchedAt": "2026-12-20T11:07:47.489Z",
       "sponsored": true
     },
     {
@@ -4086,7 +4097,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Ever-After-Again-Date_12-17-26.jpg",
       "fallbackImage": "/assets/fallbacks/trailers.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.499Z",
+      "fetchedAt": "2026-12-20T11:07:47.489Z",
       "sponsored": true
     },
     {
@@ -4102,7 +4113,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/g2a-december.webp",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -4118,7 +4129,7 @@
       "image": "https://assets.onestore.ms/cdnfiles/sfw-service-web-onestore-onerf-2017-11-8-12/store/common/images/xpalogo_black.png",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.317Z",
+      "fetchedAt": "2026-12-20T11:07:47.119Z",
       "sponsored": true
     },
     {
@@ -4134,7 +4145,7 @@
       "image": "https://images.purexbox.com/339de24d86401/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -4150,7 +4161,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.4818.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.671f16a7-fee8-49fc-b70c-69f7bdc03feb?w=400&",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.318Z",
+      "fetchedAt": "2026-12-20T11:07:47.119Z",
       "sponsored": true
     },
     {
@@ -4166,7 +4177,7 @@
       "image": "https://i.ytimg.com/vi/-k4gAVq6DzA/maxresdefault.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.281Z",
       "sponsored": true
     },
     {
@@ -4182,7 +4193,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/The-Cube-welcome-to-the-Vine-1.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z"
+      "fetchedAt": "2026-12-20T11:07:47.425Z"
     },
     {
       "id": "a863f439b070",
@@ -4197,7 +4208,7 @@
       "image": "https://images.purexbox.com/3e9dfa03a7eaa/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.560Z",
+      "fetchedAt": "2026-12-20T11:07:47.486Z",
       "sponsored": true
     },
     {
@@ -4213,7 +4224,7 @@
       "image": "https://images.purexbox.com/cc75cb62a8a13/large.jpg",
       "fallbackImage": "/assets/fallbacks/xbox.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.561Z"
+      "fetchedAt": "2026-12-20T11:07:47.486Z"
     },
     {
       "id": "e42ae2dbdc1d",
@@ -4228,7 +4239,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/match-232880-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -4244,7 +4255,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Village-in-the-Shade_2026_12-17-26_001.jpg",
       "fallbackImage": "/assets/fallbacks/trailers.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.499Z",
+      "fetchedAt": "2026-12-20T11:07:47.490Z",
       "sponsored": true
     },
     {
@@ -4260,7 +4271,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg",
       "fallbackImage": "/assets/fallbacks/trailers.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.499Z"
+      "fetchedAt": "2026-12-20T11:07:47.490Z"
     },
     {
       "id": "8a547e7ef4a9",
@@ -4275,7 +4286,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Detectorist-Guild-Dated_12-17-26.jpg",
       "fallbackImage": "/assets/fallbacks/trailers.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.499Z"
+      "fetchedAt": "2026-12-20T11:07:47.490Z"
     },
     {
       "id": "1f6585f3b617",
@@ -4290,7 +4301,7 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Conscript-DC_12-17-26.jpg",
       "fallbackImage": "/assets/fallbacks/trailers.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.499Z",
+      "fetchedAt": "2026-12-20T11:07:47.490Z",
       "sponsored": true
     },
     {
@@ -4306,7 +4317,7 @@
       "image": "https://live.staticflickr.com/65535/55703360320_b8540c10d0_k.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.070Z",
+      "fetchedAt": "2026-12-20T11:07:47.293Z",
       "sponsored": true
     },
     {
@@ -4322,7 +4333,7 @@
       "image": "https://images.digitalfoundry.net/0c6f6a2819537/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.281Z",
       "sponsored": true
     },
     {
@@ -4338,7 +4349,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/World-of-warcraft-forever-wow-hardcore-realms-1.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -4354,7 +4365,7 @@
       "image": "https://live.staticflickr.com/65535/55703254165_643b139ac1_4k.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.070Z",
+      "fetchedAt": "2026-12-20T11:07:47.294Z",
       "sponsored": true
     },
     {
@@ -4370,7 +4381,7 @@
       "image": "https://esportsinsider.com/wp-content/uploads/2026/12/match-365354.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.402Z",
+      "fetchedAt": "2026-12-20T11:07:47.428Z",
       "sponsored": true
     },
     {
@@ -4386,7 +4397,7 @@
       "image": "https://blog.playstation.com/tachyon/2026/12/10ef541666ce42106441044b1ccb7fec3729e515.jpg?fit=1024%2C1024",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.071Z",
+      "fetchedAt": "2026-12-20T11:07:47.294Z",
       "sponsored": true
     },
     {
@@ -4402,7 +4413,7 @@
       "image": "https://images.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.344Z",
       "sponsored": true
     },
     {
@@ -4418,7 +4429,7 @@
       "image": "https://i.ytimg.com/vi/m7GybKgplEs/maxresdefault.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -4434,7 +4445,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/06/empulse-1047-games.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -4450,7 +4461,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/pexels-9072217-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -4466,7 +4477,7 @@
       "image": "https://images.pushsquare.com/de3ba8bff4342/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.344Z",
       "sponsored": true
     },
     {
@@ -4482,7 +4493,7 @@
       "image": "https://images.nintendolife.com/dca0d1d9b5813/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.709Z",
+      "fetchedAt": "2026-12-20T11:07:47.668Z",
       "sponsored": true
     },
     {
@@ -4498,7 +4509,7 @@
       "image": "https://images.digitalfoundry.net/689168aff9dcc/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -4514,7 +4525,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/12/14121600/Hidden-camera-in-The-Prying-Glass-1024x551.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.440Z"
+      "fetchedAt": "2026-12-20T11:07:48.619Z"
     },
     {
       "id": "5df0d9bd5521",
@@ -4529,7 +4540,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-post-release-patch-notes-shadow-duelist-changes-conquerors-league.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -4545,7 +4556,7 @@
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3c6.png",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.402Z",
+      "fetchedAt": "2026-12-20T11:07:47.428Z",
       "sponsored": true
     },
     {
@@ -4561,7 +4572,7 @@
       "image": "https://blog.playstation.com/tachyon/2026/12/1820bb335ce2804fe876cf4223d1ae34812e41b7-scaled.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.071Z",
+      "fetchedAt": "2026-12-20T11:07:47.294Z",
       "sponsored": true
     },
     {
@@ -4577,7 +4588,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/Untitled-Design-12.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -4593,7 +4604,7 @@
       "image": "https://live.staticflickr.com/65535/55703143630_dd778c7bfd_k.jpg",
       "fallbackImage": "/assets/fallbacks/playstation.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.073Z",
+      "fetchedAt": "2026-12-20T11:07:47.296Z",
       "sponsored": true
     },
     {
@@ -4609,7 +4620,7 @@
       "image": "https://i.ytimg.com/vi/wUPTFzpEmbQ/maxresdefault.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -4625,7 +4636,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/pexels-34179716-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -4641,7 +4652,7 @@
       "image": "https://images.nintendolife.com/ffaffbd6a9d48/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.709Z",
+      "fetchedAt": "2026-12-20T11:07:47.668Z",
       "sponsored": true
     },
     {
@@ -4657,7 +4668,7 @@
       "image": "https://images.digitalfoundry.net/1e57f8d778e2d/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -4673,7 +4684,7 @@
       "image": "https://images.nintendolife.com/4d0b86f911081/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.709Z",
+      "fetchedAt": "2026-12-20T11:07:47.668Z",
       "sponsored": true
     },
     {
@@ -4689,7 +4700,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/Rockbeasts-release-date-critical-role-the-witcher-3-cyberpunk-2077-writer-cdpr.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -4705,7 +4716,7 @@
       "image": "https://esportsinsider.com/wp-content/uploads/2026/12/london-skyscrapers-aerial-overcast-14944496.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.402Z",
+      "fetchedAt": "2026-12-20T11:07:47.428Z",
       "sponsored": true
     },
     {
@@ -4721,7 +4732,7 @@
       "image": "https://images.nintendolife.com/reviews/nintendo-switch-2/stage-tour/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.709Z",
+      "fetchedAt": "2026-12-20T11:07:47.668Z",
       "sponsored": true
     },
     {
@@ -4737,7 +4748,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/divinity-main.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.409Z",
+      "fetchedAt": "2026-12-20T11:07:47.425Z",
       "sponsored": true
     },
     {
@@ -4753,7 +4764,7 @@
       "image": "https://images.pushsquare.com/1f3976acaa1b9/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.344Z",
       "sponsored": true
     },
     {
@@ -4769,7 +4780,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/match-231805-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -4785,7 +4796,7 @@
       "image": "https://images.nintendolife.com/7ab7d5916dec9/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.709Z",
+      "fetchedAt": "2026-12-20T11:07:47.668Z",
       "sponsored": true
     },
     {
@@ -4801,7 +4812,7 @@
       "image": "https://images.digitalfoundry.net/35282814d7929/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -4817,7 +4828,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/11/28091229/Mini-puzzel-in-Bye-Bye-Bonnie-1024x576.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.440Z"
+      "fetchedAt": "2026-12-20T11:07:48.619Z"
     },
     {
       "id": "5616e6a620b6",
@@ -4832,7 +4843,7 @@
       "image": "https://images.digitalfoundry.net/429bcd703bbd8/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z"
+      "fetchedAt": "2026-12-20T11:07:48.282Z"
     },
     {
       "id": "886c5dbcbee1",
@@ -4847,7 +4858,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/escape-from-tarkov-down-indefinitely-eft-battlestate-nikita-buyanov-response.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.410Z",
+      "fetchedAt": "2026-12-20T11:07:47.426Z",
       "sponsored": true
     },
     {
@@ -4863,7 +4874,7 @@
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1ea-1f1fa.png",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.402Z",
+      "fetchedAt": "2026-12-20T11:07:47.428Z",
       "sponsored": true
     },
     {
@@ -4879,7 +4890,7 @@
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f998.png",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.403Z",
+      "fetchedAt": "2026-12-20T11:07:47.428Z",
       "sponsored": true
     },
     {
@@ -4895,7 +4906,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/match-231799-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -4911,7 +4922,7 @@
       "image": "https://images.digitalfoundry.net/339312fbf8264/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -4927,7 +4938,7 @@
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3c6.png",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.403Z",
+      "fetchedAt": "2026-12-20T11:07:47.429Z",
       "sponsored": true
     },
     {
@@ -4943,7 +4954,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/match-231796-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -4959,7 +4970,7 @@
       "image": "https://images.digitalfoundry.net/295dded9afb9c/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -4975,7 +4986,7 @@
       "image": "https://images.digitalfoundry.net/9ed3d82163e57/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -4991,7 +5002,7 @@
       "image": "https://images.nintendolife.com/d75d1fd8d3f7f/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5007,7 +5018,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.410Z",
+      "fetchedAt": "2026-12-20T11:07:47.426Z",
       "sponsored": true
     },
     {
@@ -5023,7 +5034,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/esports2-7773733-300x169.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -5039,7 +5050,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/11/28093055/Making-lemonade-in-Lemonade-Apocalypse-1024x576.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.440Z",
+      "fetchedAt": "2026-12-20T11:07:48.619Z",
       "sponsored": true
     },
     {
@@ -5055,7 +5066,7 @@
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2694.png",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.403Z",
+      "fetchedAt": "2026-12-20T11:07:47.429Z",
       "sponsored": true
     },
     {
@@ -5071,7 +5082,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/Untitled-Design-26.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.410Z",
+      "fetchedAt": "2026-12-20T11:07:47.426Z",
       "sponsored": true
     },
     {
@@ -5087,7 +5098,7 @@
       "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/skull-and-bones-free-epic-games-store-deluxe-edition.jpg",
       "fallbackImage": "/assets/fallbacks/pc.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.410Z",
+      "fetchedAt": "2026-12-20T11:07:47.426Z",
       "sponsored": true
     },
     {
@@ -5103,7 +5114,7 @@
       "image": "https://i.ytimg.com/vi/RQp7tn5cK8g/maxresdefault.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -5119,7 +5130,7 @@
       "image": "https://images.digitalfoundry.net/87b3d80a2fb4d/large.jpg",
       "fallbackImage": "/assets/fallbacks/hardware.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.288Z",
+      "fetchedAt": "2026-12-20T11:07:48.282Z",
       "sponsored": true
     },
     {
@@ -5135,7 +5146,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/esports-setup-33050959-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -5151,23 +5162,7 @@
       "image": "https://images.nintendolife.com/20a38698c2b6f/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
-      "sponsored": true
-    },
-    {
-      "id": "c5d2703ec08d",
-      "title": "Sharper Esport edge M&#038;M on Sunset to set up Oasis Gaming clash in SEA Kickoff qualifier",
-      "link": "https://esportsinsider.com/2026/12/sharper-esport-edge-mm-in-deciding-map-to-set-up-oasis-gaming-clash-in-sea-qualifier",
-      "source": "Esports Insider",
-      "sourceId": "esports-insider",
-      "category": "Esports",
-      "publishedAt": "2026-12-10T07:11:45.000Z",
-      "summary": "Thai side Sharper Esport beat M&M 2-1 in the lower bracket of the VCT Pacific Kickoff Southeast Asia qualifier. The win keeps them in contention for the region&#039;s single direct place at Kickoff, with Oasis Gaming nex…",
-      "summaryType": "snippet",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3c6.png",
-      "fallbackImage": "/assets/fallbacks/esports.svg",
-      "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.403Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5183,7 +5178,7 @@
       "image": "https://images.nintendolife.com/d19459a1d7c8e/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5199,7 +5194,7 @@
       "image": "https://assetsio.gnwcdn.com/20261208110952_1.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.380Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -5215,7 +5210,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/esports-desk-20648391-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -5231,7 +5226,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/11/28081840/Fire-Breather-in-My-Cannibal-Family-1024x576.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.440Z"
+      "fetchedAt": "2026-12-20T11:07:48.619Z"
     },
     {
       "id": "6d0c85093681",
@@ -5246,7 +5241,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_596cabbfe83f26a47cae28d63439a06c9d409571.1920x1080.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.385Z",
+      "fetchedAt": "2026-12-20T11:07:47.380Z",
       "sponsored": true
     },
     {
@@ -5262,7 +5257,7 @@
       "image": "https://images.purexbox.com/f7704c1498ea3/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.468Z",
       "sponsored": true
     },
     {
@@ -5278,7 +5273,7 @@
       "image": "https://images.nintendolife.com/8af067928b649/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5294,7 +5289,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/esports-news-gaming-7915376-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -5310,7 +5305,7 @@
       "image": "https://images.nintendolife.com/23ee8465c081f/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5326,7 +5321,7 @@
       "image": "https://images.nintendolife.com/2b7748805920e/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5342,7 +5337,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/esports-news-gaming-headset-5489388-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.449Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -5358,7 +5353,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/12/02082429/Drawing-in-Lets-make-SILLY-ART-1024x576.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.440Z"
+      "fetchedAt": "2026-12-20T11:07:48.620Z"
     },
     {
       "id": "05115b24e4e4",
@@ -5373,7 +5368,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/gaming-desk-dim-room-19859074-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.450Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -5389,7 +5384,7 @@
       "image": "https://esports-news.co.uk/wp-content/uploads/2026/12/pc-desk-dark-6942359-300x200.jpg",
       "fallbackImage": "/assets/fallbacks/esports.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.450Z",
+      "fetchedAt": "2026-12-20T11:07:47.605Z",
       "sponsored": true
     },
     {
@@ -5405,7 +5400,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/11/27112937/Mouse-Work-archery.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.441Z",
+      "fetchedAt": "2026-12-20T11:07:48.620Z",
       "sponsored": true
     },
     {
@@ -5421,7 +5416,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/12/1.png?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.386Z"
+      "fetchedAt": "2026-12-20T11:07:47.380Z"
     },
     {
       "id": "205562d8a194",
@@ -5436,7 +5431,7 @@
       "image": "https://images.nintendolife.com/a454163bd2bec/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5452,7 +5447,7 @@
       "image": "https://images.nintendolife.com/be63debb0dc39/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5468,7 +5463,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/10/07154543/Grandpa-talking-at-Family-Reunion-1024x576.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.441Z",
+      "fetchedAt": "2026-12-20T11:07:48.620Z",
       "sponsored": true
     },
     {
@@ -5484,7 +5479,7 @@
       "image": "https://images.pushsquare.com/1ce146d1b7bca/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.344Z",
       "sponsored": true
     },
     {
@@ -5500,7 +5495,7 @@
       "image": "https://images.nintendolife.com/7047c978fa504/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5516,7 +5511,7 @@
       "image": "https://images.nintendolife.com/06de9c6c539aa/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.710Z",
+      "fetchedAt": "2026-12-20T11:07:47.669Z",
       "sponsored": true
     },
     {
@@ -5532,7 +5527,7 @@
       "image": "https://images.pushsquare.com/37fd0c34951a4/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.344Z",
       "sponsored": true
     },
     {
@@ -5548,7 +5543,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/11/12093831/Bowl-of-mush-in-Vales-Echo-1024x576.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.441Z",
+      "fetchedAt": "2026-12-20T11:07:48.620Z",
       "sponsored": true
     },
     {
@@ -5564,7 +5559,7 @@
       "image": "https://images.pushsquare.com/3d4a81316b91f/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5580,7 +5575,7 @@
       "image": "https://s3-igpbucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/11/09082217/Clues-from-The-Marvelous-Raincaster-of-Yell-Holler-1024x576.jpg",
       "fallbackImage": "/assets/fallbacks/indie.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:06.441Z",
+      "fetchedAt": "2026-12-20T11:07:48.620Z",
       "sponsored": true
     },
     {
@@ -5596,7 +5591,7 @@
       "image": "https://assetsio.gnwcdn.com/company-of-heroes-3-flamethrower.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.380Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -5612,7 +5607,7 @@
       "image": "https://images.pushsquare.com/a033497181d39/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5628,7 +5623,7 @@
       "image": "https://images.purexbox.com/fa08a34c7283f/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.468Z",
       "sponsored": true
     },
     {
@@ -5644,7 +5639,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTAVI-12.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.387Z",
+      "fetchedAt": "2026-12-20T11:07:47.381Z",
       "sponsored": true
     },
     {
@@ -5660,7 +5655,7 @@
       "image": "https://images.pushsquare.com/5495f7d21632d/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5676,7 +5671,7 @@
       "image": "https://images.pushsquare.com/23057613ddab1/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5692,7 +5687,7 @@
       "image": "https://images.pushsquare.com/fe3dbbe1cef40/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5708,7 +5703,7 @@
       "image": "https://images.pushsquare.com/63841c198939c/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5724,7 +5719,7 @@
       "image": "https://images.purexbox.com/5e25a024797e2/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.468Z",
       "sponsored": true
     },
     {
@@ -5740,7 +5735,7 @@
       "image": "https://images.pushsquare.com/8d5c3e433e487/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5756,7 +5751,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/11/NS2_TheLegendofZeldaOcarinaofTime_scrn_12.png?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.387Z",
+      "fetchedAt": "2026-12-20T11:07:47.381Z",
       "sponsored": true
     },
     {
@@ -5772,7 +5767,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/A-1.png?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.388Z",
+      "fetchedAt": "2026-12-20T11:07:47.381Z",
       "sponsored": true
     },
     {
@@ -5788,7 +5783,7 @@
       "image": "https://images.pushsquare.com/98062f43e78ad/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5804,7 +5799,7 @@
       "image": "https://images.pushsquare.com/e110456400130/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.528Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5820,7 +5815,7 @@
       "image": "https://assetsio.gnwcdn.com/Virtue-and-a-Sledgehammer-review-header-BB.png?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.380Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -5836,7 +5831,7 @@
       "image": "https://images.pushsquare.com/7d74ce3841fac/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.529Z",
+      "fetchedAt": "2026-12-20T11:07:47.345Z",
       "sponsored": true
     },
     {
@@ -5852,7 +5847,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/pbz8-Large.jpeg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.389Z",
+      "fetchedAt": "2026-12-20T11:07:47.382Z",
       "sponsored": true
     },
     {
@@ -5868,7 +5863,7 @@
       "image": "https://assetsio.gnwcdn.com/MSI-Claw-8-EX-AI%2B-review.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.380Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -5884,7 +5879,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/ss_bb98303b3be6568674ce781c48a8b11cf23fd578.1920x1080.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.391Z",
+      "fetchedAt": "2026-12-20T11:07:47.383Z",
       "sponsored": true
     },
     {
@@ -5900,7 +5895,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/f4808a077d8fb54d01c340b1da50f110cfed32c3532ab697fc8bc65ad39344eb.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.391Z"
+      "fetchedAt": "2026-12-20T11:07:47.384Z"
     },
     {
       "id": "2a2c97d6a6ec",
@@ -5915,7 +5910,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/Lead.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.391Z",
+      "fetchedAt": "2026-12-20T11:07:47.384Z",
       "sponsored": true
     },
     {
@@ -5931,7 +5926,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/mw4-2.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.390Z",
+      "fetchedAt": "2026-12-20T11:07:47.383Z",
       "sponsored": true
     },
     {
@@ -5947,7 +5942,7 @@
       "image": "https://assetsio.gnwcdn.com/20261015192232_1.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -5963,7 +5958,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/1212.jpg?w=300",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.391Z",
+      "fetchedAt": "2026-12-20T11:07:47.384Z",
       "sponsored": true
     },
     {
@@ -5979,7 +5974,7 @@
       "image": "https://assetsio.gnwcdn.com/rose-belmont.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -5995,7 +5990,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/ss_69ba6b9889cd57f09f553e607e51f75a5bbf8b92.1920x1080.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.392Z",
+      "fetchedAt": "2026-12-20T11:07:47.384Z",
       "sponsored": true
     },
     {
@@ -6011,7 +6006,7 @@
       "image": "https://assetsio.gnwcdn.com/Valor-Mortis-General-Lothaire.png?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -6027,7 +6022,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/ss_5a602d2d70972c8fdb8c97bfb7100974ff9139c3.1920x1080.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.392Z",
+      "fetchedAt": "2026-12-20T11:07:47.385Z",
       "sponsored": true
     },
     {
@@ -6043,7 +6038,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/10/1_b1f08d.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.392Z"
+      "fetchedAt": "2026-12-20T11:07:47.385Z"
     },
     {
       "id": "dac8f518249b",
@@ -6058,7 +6053,7 @@
       "image": "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-01.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -6074,7 +6069,7 @@
       "image": "https://images.purexbox.com/c8122d8ae49cb/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.468Z",
       "sponsored": true
     },
     {
@@ -6090,7 +6085,7 @@
       "image": "https://www.gamespot.com/wp-content/uploads/2026/09/ss_f1e64474ab9acbd661e8fb3bbf5c906a402225aa.1920x1080.jpg?w=636",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.389Z",
+      "fetchedAt": "2026-12-20T11:07:47.382Z",
       "sponsored": true
     },
     {
@@ -6106,7 +6101,7 @@
       "image": "https://assetsio.gnwcdn.com/Nighthawks-bartender.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -6122,7 +6117,7 @@
       "image": "https://assetsio.gnwcdn.com/20260919102815_1.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -6138,7 +6133,7 @@
       "image": "https://images.purexbox.com/13cbd45e573b4/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.468Z",
       "sponsored": true
     },
     {
@@ -6154,7 +6149,7 @@
       "image": "https://assetsio.gnwcdn.com/roman-sands-rebuild-bestest-best.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -6170,7 +6165,7 @@
       "image": "https://assetsio.gnwcdn.com/Control-Resonant-review-BB.png?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -6186,7 +6181,7 @@
       "image": "https://assetsio.gnwcdn.com/Steam-Frame-with-controllers.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.372Z",
       "sponsored": true
     },
     {
@@ -6202,7 +6197,7 @@
       "image": "https://assetsio.gnwcdn.com/moonlighter-2_0006_thwack.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.373Z",
       "sponsored": true
     },
     {
@@ -6218,7 +6213,7 @@
       "image": "https://assetsio.gnwcdn.com/the-blood-of-dawnwalker-review-best-01.jpg?width=690&quality=85&format=jpg&auto=webp",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.381Z",
+      "fetchedAt": "2026-12-20T11:07:47.373Z",
       "sponsored": true
     },
     {
@@ -6234,7 +6229,7 @@
       "image": "https://images.purexbox.com/93e6f3dbc72b0/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.468Z",
       "sponsored": true
     },
     {
@@ -6250,7 +6245,7 @@
       "image": "https://images.purexbox.com/f6580b59ee26f/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.469Z",
       "sponsored": true
     },
     {
@@ -6266,7 +6261,7 @@
       "image": "https://images.purexbox.com/da9849044ff83/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.469Z",
       "sponsored": true
     },
     {
@@ -6282,7 +6277,7 @@
       "image": "https://images.purexbox.com/240d9ffa85eba/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.469Z",
       "sponsored": true
     },
     {
@@ -6298,7 +6293,7 @@
       "image": "https://images.purexbox.com/b2dc0e4105284/large.jpg",
       "fallbackImage": "/assets/fallbacks/reviews.svg",
       "imageType": "real",
-      "fetchedAt": "2026-12-20T10:09:05.698Z",
+      "fetchedAt": "2026-12-20T11:07:47.469Z",
       "sponsored": true
     }
   ]
