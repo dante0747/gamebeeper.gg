@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T05:08:51.532Z",
+  "generatedAt": "2026-12-20T06:13:53.855Z",
   "totalSources": 7,
-  "onlineSources": 7,
-  "failedSources": 0,
+  "onlineSources": 4,
+  "failedSources": 3,
   "sources": [
     {
       "id": "digital-foundry-yt",
@@ -19,20 +19,23 @@
     {
       "id": "ign-yt",
       "name": "IGN",
-      "ok": true,
-      "videosFetched": 12
+      "ok": false,
+      "error": "HTTP 503",
+      "videosFetched": 0
     },
     {
       "id": "nintendo-yt",
       "name": "Nintendo",
-      "ok": true,
-      "videosFetched": 12
+      "ok": false,
+      "error": "HTTP 503",
+      "videosFetched": 0
     },
     {
       "id": "playstation-yt",
       "name": "PlayStation",
-      "ok": true,
-      "videosFetched": 12
+      "ok": false,
+      "error": "HTTP 503",
+      "videosFetched": 0
     },
     {
       "id": "the-game-awards-yt",
