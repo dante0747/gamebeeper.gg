@@ -1,15 +1,14 @@
 {
-  "generatedAt": "2026-12-25T07:10:57.853Z",
+  "generatedAt": "2026-12-25T08:11:23.705Z",
   "totalSources": 7,
-  "onlineSources": 6,
-  "failedSources": 1,
+  "onlineSources": 7,
+  "failedSources": 0,
   "sources": [
     {
       "id": "digital-foundry-yt",
       "name": "Digital Foundry",
-      "ok": false,
-      "error": "HTTP 503",
-      "videosFetched": 0
+      "ok": true,
+      "videosFetched": 12
     },
     {
       "id": "gamespot-yt",
