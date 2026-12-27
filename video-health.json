@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-27T03:11:42.646Z",
+  "generatedAt": "2026-12-27T04:10:44.907Z",
   "totalSources": 7,
-  "onlineSources": 3,
-  "failedSources": 4,
+  "onlineSources": 0,
+  "failedSources": 7,
   "sources": [
     {
       "id": "digital-foundry-yt",
       "name": "Digital Foundry",
-      "ok": true,
-      "videosFetched": 12
+      "ok": false,
+      "error": "HTTP 503",
+      "videosFetched": 0
     },
     {
       "id": "gamespot-yt",
@@ -27,8 +28,9 @@
     {
       "id": "nintendo-yt",
       "name": "Nintendo",
-      "ok": true,
-      "videosFetched": 12
+      "ok": false,
+      "error": "HTTP 503",
+      "videosFetched": 0
     },
     {
       "id": "playstation-yt",
@@ -47,8 +49,9 @@
     {
       "id": "xbox-yt",
       "name": "Xbox",
-      "ok": true,
-      "videosFetched": 12
+      "ok": false,
+      "error": "HTTP 503",
+      "videosFetched": 0
     }
   ]
 }
