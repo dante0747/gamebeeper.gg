@@ -1,15 +1,14 @@
 {
-  "generatedAt": "2026-12-27T05:10:42.459Z",
+  "generatedAt": "2026-12-27T06:13:55.632Z",
   "totalSources": 7,
-  "onlineSources": 0,
-  "failedSources": 7,
+  "onlineSources": 2,
+  "failedSources": 5,
   "sources": [
     {
       "id": "digital-foundry-yt",
       "name": "Digital Foundry",
-      "ok": false,
-      "error": "HTTP 503",
-      "videosFetched": 0
+      "ok": true,
+      "videosFetched": 12
     },
     {
       "id": "gamespot-yt",
@@ -42,9 +41,8 @@
     {
       "id": "the-game-awards-yt",
       "name": "The Game Awards",
-      "ok": false,
-      "error": "HTTP 503",
-      "videosFetched": 0
+      "ok": true,
+      "videosFetched": 12
     },
     {
       "id": "xbox-yt",
