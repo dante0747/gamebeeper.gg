@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:10:54.099Z",
+  "generatedAt": "2027-01-01T05:11:17.201Z",
   "totalSources": 7,
   "onlineSources": 1,
   "failedSources": 6,
@@ -14,8 +14,9 @@
     {
       "id": "gamespot-yt",
       "name": "GameSpot",
-      "ok": true,
-      "videosFetched": 12
+      "ok": false,
+      "error": "HTTP 503",
+      "videosFetched": 0
     },
     {
       "id": "ign-yt",
@@ -27,9 +28,8 @@
     {
       "id": "nintendo-yt",
       "name": "Nintendo",
-      "ok": false,
-      "error": "HTTP 503",
-      "videosFetched": 0
+      "ok": true,
+      "videosFetched": 12
     },
     {
       "id": "playstation-yt",
